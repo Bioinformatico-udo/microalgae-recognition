@@ -1,0 +1,26 @@
+# Configuración para cultivos policlonales
+
+# Rutas
+path: ../procesados/policlonales
+train: entrenamiento/images
+val: validacion/images
+test: prueba/images
+
+# Clases
+nc: 3  # Tres especies
+names: 
+  - 'Chlorella vulgaris'
+  - 'Spirulina maxima'
+  - 'Dunaliella salina'
+
+# Información adicional
+description: Dataset de microalgas policlonales - Tres especies
+version: 1.0
+created: 2024-01-01
+author: Laboratorio de Microalgas
+
+# Estadísticas (se completan automáticamente)
+# num_train: 0
+# num_val: 0
+# num_test: 0
+# classes_distribution: {}

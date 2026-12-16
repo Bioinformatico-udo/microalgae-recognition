@@ -1,0 +1,7 @@
+path: c:\PythonProjects\microalgas_detector\datos\dataset_tch_procesado
+train: images/train
+val: images/val
+test: images/test
+nc: 1
+names:
+- Tetraselmis_chuii

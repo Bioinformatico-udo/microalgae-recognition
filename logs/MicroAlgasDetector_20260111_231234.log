@@ -1,0 +1,19 @@
+2026-01-11 23:12:34 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260111_231234.log
+2026-01-11 23:12:34 - root - INFO - Nivel de log: INFO
+2026-01-11 23:12:44 - __main__ - ERROR - Error al iniciar la aplicación: name 'QWidget' is not defined
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 75, in main
+    ventana = VentanaPrincipal(config)
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 20, in __init__
+    self.inicializar_interfaz()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 35, in inicializar_interfaz
+    self.panel_estadisticas = PanelEstadisticas(self.config)
+                              ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_estadisticas.py", line 38, in __init__
+    self.inicializar_ui()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_estadisticas.py", line 74, in inicializar_ui
+    panel_izquierdo = QWidget()
+                      ^^^^^^^
+NameError: name 'QWidget' is not defined. Did you mean: 'QTabWidget'?

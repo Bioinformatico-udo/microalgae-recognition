@@ -1,0 +1,2367 @@
+{
+  "exito": true,
+  "total_imagenes": 6,
+  "imagenes_procesadas": 6,
+  "total_detecciones": 60,
+  "resultados_por_imagen": [
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0000.jpg",
+      "nombre": "test_0000.jpg",
+      "detecciones": 15,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 15,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9217000603675842,
+            "bbox": {
+              "x1": 334.10205078125,
+              "y1": 240.93539428710938,
+              "x2": 358.93841552734375,
+              "y2": 265.1213684082031,
+              "centro_x": 346.5202331542969,
+              "centro_y": 253.02838134765625,
+              "ancho": 24.83636474609375,
+              "alto": 24.18597412109375,
+              "area": 600.6916750110686,
+              "relacion_aspecto": 1.0268912313286882
+            },
+            "metricas": {
+              "diametro_equivalente": 27.655458680291225,
+              "perimetro": 98.044677734375,
+              "circularidad": 0.785259918098804
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813665"
+          },
+          {
+            "id": 2,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9125555157661438,
+            "bbox": {
+              "x1": 280.1883544921875,
+              "y1": 497.6295166015625,
+              "x2": 310.82470703125,
+              "y2": 527.187744140625,
+              "centro_x": 295.50653076171875,
+              "centro_y": 512.4086303710938,
+              "ancho": 30.6363525390625,
+              "alto": 29.5582275390625,
+              "area": 905.5562793165445,
+              "relacion_aspecto": 1.0364746160295035
+            },
+            "metricas": {
+              "diametro_equivalente": 33.95570739668171,
+              "perimetro": 120.38916015625,
+              "circularidad": 0.7851462139927126
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813687"
+          },
+          {
+            "id": 3,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9054069519042969,
+            "bbox": {
+              "x1": 441.9409484863281,
+              "y1": 367.50946044921875,
+              "x2": 464.2529602050781,
+              "y2": 389.79046630859375,
+              "centro_x": 453.0969543457031,
+              "centro_y": 378.64996337890625,
+              "ancho": 22.31201171875,
+              "alto": 22.281005859375,
+              "area": 497.1340638399124,
+              "relacion_aspecto": 1.0013915825690587
+            },
+            "metricas": {
+              "diametro_equivalente": 25.158909934968793,
+              "perimetro": 89.18603515625,
+              "circularidad": 0.7853977836947321
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813702"
+          },
+          {
+            "id": 4,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.904981255531311,
+            "bbox": {
+              "x1": 104.09332275390625,
+              "y1": 503.4173889160156,
+              "x2": 130.99929809570312,
+              "y2": 529.4078369140625,
+              "centro_x": 117.54631042480469,
+              "centro_y": 516.4126129150391,
+              "ancho": 26.905975341796875,
+              "alto": 25.990447998046875,
+              "area": 699.2983529577032,
+              "relacion_aspecto": 1.035225531465206
+            },
+            "metricas": {
+              "diametro_equivalente": 29.839140680554376,
+              "perimetro": 105.7928466796875,
+              "circularidad": 0.7851628861635654
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813715"
+          },
+          {
+            "id": 5,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.895989179611206,
+            "bbox": {
+              "x1": 126.79353332519531,
+              "y1": 305.8184814453125,
+              "x2": 156.4904327392578,
+              "y2": 334.9241943359375,
+              "centro_x": 141.64198303222656,
+              "centro_y": 320.371337890625,
+              "ancho": 29.6968994140625,
+              "alto": 29.105712890625,
+              "area": 864.3494280874729,
+              "relacion_aspecto": 1.0203117005125109
+            },
+            "metricas": {
+              "diametro_equivalente": 33.17414463569773,
+              "perimetro": 117.605224609375,
+              "circularidad": 0.7853187770734799
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813728"
+          },
+          {
+            "id": 6,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.86489337682724,
+            "bbox": {
+              "x1": 330.681640625,
+              "y1": 346.9453125,
+              "x2": 356.87841796875,
+              "y2": 373.67242431640625,
+              "centro_x": 343.780029296875,
+              "centro_y": 360.3088684082031,
+              "ancho": 26.19677734375,
+              "alto": 26.72711181640625,
+              "area": 700.1641972959042,
+              "relacion_aspecto": 0.9801574342824911
+            },
+            "metricas": {
+              "diametro_equivalente": 29.85760780445911,
+              "perimetro": 105.8477783203125,
+              "circularidad": 0.7853192980729149
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813742"
+          },
+          {
+            "id": 7,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8352824449539185,
+            "bbox": {
+              "x1": 536.456787109375,
+              "y1": 151.68284606933594,
+              "x2": 567.741455078125,
+              "y2": 182.2634735107422,
+              "centro_x": 552.09912109375,
+              "centro_y": 166.97315979003906,
+              "ancho": 31.28466796875,
+              "alto": 30.58062744140625,
+              "area": 956.7047757804394,
+              "relacion_aspecto": 1.0230224356479514
+            },
+            "metricas": {
+              "diametro_equivalente": 34.901494998934396,
+              "perimetro": 123.7305908203125,
+              "circularidad": 0.7852964469886895
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813755"
+          },
+          {
+            "id": 8,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.7962141633033752,
+            "bbox": {
+              "x1": 368.88262939453125,
+              "y1": 432.0216064453125,
+              "x2": 417.77178955078125,
+              "y2": 478.8221435546875,
+              "centro_x": 393.32720947265625,
+              "centro_y": 455.421875,
+              "ancho": 48.88916015625,
+              "alto": 46.800537109375,
+              "area": 2288.038954138756,
+              "relacion_aspecto": 1.0446281853986803
+            },
+            "metricas": {
+              "diametro_equivalente": 53.97426865001459,
+              "perimetro": 191.37939453125,
+              "circularidad": 0.7850239841889591
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813768"
+          },
+          {
+            "id": 9,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7655935287475586,
+            "bbox": {
+              "x1": 403.04888916015625,
+              "y1": 526.78173828125,
+              "x2": 446.4000244140625,
+              "y2": 569.26220703125,
+              "centro_x": 424.7244567871094,
+              "centro_y": 548.02197265625,
+              "ancho": 43.35113525390625,
+              "alto": 42.48046875,
+              "area": 1841.5765464305878,
+              "relacion_aspecto": 1.0204956896551725
+            },
+            "metricas": {
+              "diametro_equivalente": 48.422805407909145,
+              "perimetro": 171.6632080078125,
+              "circularidad": 0.7853173470724724
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813781"
+          },
+          {
+            "id": 10,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7193354964256287,
+            "bbox": {
+              "x1": 71.26426696777344,
+              "y1": 484.099609375,
+              "x2": 99.80326843261719,
+              "y2": 512.0905151367188,
+              "centro_x": 85.53376770019531,
+              "centro_y": 498.0950622558594,
+              "ancho": 28.53900146484375,
+              "alto": 27.99090576171875,
+              "area": 798.8325005359948,
+              "relacion_aspecto": 1.0195812064029237
+            },
+            "metricas": {
+              "diametro_equivalente": 31.892085684415523,
+              "perimetro": 113.059814453125,
+              "circularidad": 0.7853243311428348
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813794"
+          },
+          {
+            "id": 11,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.676575779914856,
+            "bbox": {
+              "x1": 134.4647216796875,
+              "y1": 560.98193359375,
+              "x2": 165.1142578125,
+              "y2": 590.091796875,
+              "centro_x": 149.78948974609375,
+              "centro_y": 575.536865234375,
+              "ancho": 30.6495361328125,
+              "alto": 29.10986328125,
+              "area": 892.2038064599037,
+              "relacion_aspecto": 1.0528917926094905
+            },
+            "metricas": {
+              "diametro_equivalente": 33.70443840724819,
+              "perimetro": 119.518798828125,
+              "circularidad": 0.7848768074438804
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813806"
+          },
+          {
+            "id": 12,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.657829225063324,
+            "bbox": {
+              "x1": 391.1082458496094,
+              "y1": 238.35336303710938,
+              "x2": 426.2431335449219,
+              "y2": 271.1786804199219,
+              "centro_x": 408.6756896972656,
+              "centro_y": 254.76602172851562,
+              "ancho": 35.1348876953125,
+              "alto": 32.8253173828125,
+              "area": 1153.3138398081064,
+              "relacion_aspecto": 1.0703594206132276
+            },
+            "metricas": {
+              "diametro_equivalente": 38.32029212224296,
+              "perimetro": 135.92041015625,
+              "circularidad": 0.7844910890255024
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813820"
+          },
+          {
+            "id": 13,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.6088429093360901,
+            "bbox": {
+              "x1": 556.501953125,
+              "y1": 340.7041931152344,
+              "x2": 592.908935546875,
+              "y2": 377.0636901855469,
+              "centro_x": 574.7054443359375,
+              "centro_y": 358.8839416503906,
+              "ancho": 36.406982421875,
+              "alto": 36.3594970703125,
+              "area": 1323.7395707070827,
+              "relacion_aspecto": 1.0013059958302137
+            },
+            "metricas": {
+              "diametro_equivalente": 41.05408101949191,
+              "perimetro": 145.532958984375,
+              "circularidad": 0.7853978289356895
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813833"
+          },
+          {
+            "id": 14,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.605338454246521,
+            "bbox": {
+              "x1": 416.5791015625,
+              "y1": 134.35720825195312,
+              "x2": 463.9656982421875,
+              "y2": 181.16744995117188,
+              "centro_x": 440.27239990234375,
+              "centro_y": 157.7623291015625,
+              "ancho": 47.3865966796875,
+              "alto": 46.81024169921875,
+              "area": 2218.1780438795686,
+              "relacion_aspecto": 1.012312582878169
+            },
+            "metricas": {
+              "diametro_equivalente": 53.14388020017691,
+              "perimetro": 188.3936767578125,
+              "circularidad": 0.7853687600125234
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:21.813846"
+          },
+          {
+            "id": 15,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.40407100319862366,
+            "bbox": {
+              "x1": 492.96868896484375,
+              "y1": 87.60452270507812,
+              "x2": 521.9390258789062,
+              "y2": 115.072998046875,
+              "centro_x": 507.453857421875,
+              "centro_y": 101.33876037597656,
+              "ancho": 28.9703369140625,
+              "alto": 27.468475341796875,
+              "area": 795.7709851674736,
+              "relacion_aspecto": 1.0546758257812856
+            },
+            "metricas": {
+              "diametro_equivalente": 31.830914012451576,
+              "perimetro": 112.87762451171875,
+              "circularidad": 0.784842010811618
+            },
+            "estado": "baja_confianza",
+            "timestamp": "2026-01-11T20:42:21.813860"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 15,
+          "conteo_por_clase": {
+            "Dunaliella": 5,
+            "Spirulina": 4,
+            "Chlorella": 6
+          },
+          "densidad": 3.662109375e-05,
+          "cobertura": 4.037000248880986,
+          "area_total": 16535.55301941652,
+          "confianza": {
+            "promedio": 0.7649739563465119,
+            "std": 0.14611041366953262,
+            "min": 0.40407100319862366,
+            "max": 0.9217000603675842,
+            "mediana": 0.7962141633033752,
+            "histograma": [
+              1,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              5
+            ]
+          },
+          "tamano": {
+            "area_promedio": 1102.3702012944345,
+            "area_std": 550.0307912183979,
+            "area_min": 497.1340638399124,
+            "area_max": 2288.038954138756,
+            "diametro_promedio": 36.45901530903587,
+            "diametro_std": 8.620993905648188,
+            "histograma_areas": [
+              2,
+              4,
+              4,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Chlorella",
+            "clase_menoritaria": "Spirulina",
+            "indice_diversidad": 0.2,
+            "uniformidad": 0.8367006838144548
+          },
+          "estadisticas_clases": {
+            "Dunaliella": {
+              "conteo": 5,
+              "porcentaje": 33.33333333333333,
+              "confianza": {
+                "promedio": 0.8046856999397278,
+                "std": 0.10776323770789702,
+                "min": 0.605338454246521,
+                "max": 0.9217000603675842,
+                "mediana": 0.8352824449539185
+              },
+              "tamano": {
+                "area_promedio": 1352.7555292211473,
+                "area_std": 744.5861804274306,
+                "area_min": 600.6916750110686,
+                "area_max": 2288.038954138756,
+                "diametro_promedio": 39.906542066775245,
+                "diametro_std": 11.395162764796533
+              },
+              "densidad_relativa": 0.3333333333333333
+            },
+            "Spirulina": {
+              "conteo": 4,
+              "porcentaje": 26.666666666666668,
+              "confianza": {
+                "promedio": 0.9047332257032394,
+                "std": 0.005877116420435729,
+                "min": 0.895989179611206,
+                "max": 0.9125555157661438,
+                "mediana": 0.905194103717804
+              },
+              "tamano": {
+                "area_promedio": 741.5845310504083,
+                "area_std": 160.85871592106218,
+                "area_min": 497.1340638399124,
+                "area_max": 905.5562793165445,
+                "diametro_promedio": 30.531975661975654,
+                "diametro_std": 3.466008204518192
+              },
+              "densidad_relativa": 0.26666666666666666
+            },
+            "Chlorella": {
+              "conteo": 6,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.6387079904476801,
+                "std": 0.11572003895706413,
+                "min": 0.40407100319862366,
+                "max": 0.7655935287475586,
+                "mediana": 0.66720250248909
+              },
+              "tamano": {
+                "area_promedio": 1134.2395415181916,
+                "area_std": 370.1891120900371,
+                "area_min": 795.7709851674736,
+                "area_max": 1841.5765464305878,
+                "diametro_promedio": 37.53743610895989,
+                "diametro_std": 5.924485448458503
+              },
+              "densidad_relativa": 0.4
+            }
+          },
+          "resumen": "15 células detectadas, 4.04% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:21.814875",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0001.jpg",
+      "nombre": "test_0001.jpg",
+      "detecciones": 5,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 5,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9384821057319641,
+            "bbox": {
+              "x1": 208.471923828125,
+              "y1": 427.21246337890625,
+              "x2": 239.84506225585938,
+              "y2": 457.00030517578125,
+              "centro_x": 224.1584930419922,
+              "centro_y": 442.10638427734375,
+              "ancho": 31.373138427734375,
+              "alto": 29.787841796875,
+              "area": 934.5380841568112,
+              "relacion_aspecto": 1.053219586758571
+            },
+            "metricas": {
+              "diametro_equivalente": 34.494794459591866,
+              "perimetro": 122.32196044921875,
+              "circularidad": 0.7848704937903858
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.163053"
+          },
+          {
+            "id": 2,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9368348717689514,
+            "bbox": {
+              "x1": 96.65536499023438,
+              "y1": 329.7532958984375,
+              "x2": 121.37008666992188,
+              "y2": 353.384765625,
+              "centro_x": 109.01272583007812,
+              "centro_y": 341.56903076171875,
+              "ancho": 24.7147216796875,
+              "alto": 23.6314697265625,
+              "area": 584.045197173953,
+              "relacion_aspecto": 1.0458393813698093
+            },
+            "metricas": {
+              "diametro_equivalente": 27.26956987109482,
+              "perimetro": 96.6923828125,
+              "circularidad": 0.7850038656385667
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.163074"
+          },
+          {
+            "id": 3,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.9143872857093811,
+            "bbox": {
+              "x1": 369.49871826171875,
+              "y1": 303.6460876464844,
+              "x2": 413.51959228515625,
+              "y2": 346.0944519042969,
+              "centro_x": 391.5091552734375,
+              "centro_y": 324.8702697753906,
+              "ancho": 44.0208740234375,
+              "alto": 42.4483642578125,
+              "area": 1868.6140954941511,
+              "relacion_aspecto": 1.0370452382116369
+            },
+            "metricas": {
+              "diametro_equivalente": 48.7769757183928,
+              "perimetro": 172.9384765625,
+              "circularidad": 0.7851384147365581
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.163089"
+          },
+          {
+            "id": 4,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9011096358299255,
+            "bbox": {
+              "x1": 381.8875732421875,
+              "y1": 542.097412109375,
+              "x2": 400.68109130859375,
+              "y2": 559.62158203125,
+              "centro_x": 391.2843322753906,
+              "centro_y": 550.8594970703125,
+              "ancho": 18.79351806640625,
+              "alto": 17.524169921875,
+              "area": 329.3408040255308,
+              "relacion_aspecto": 1.0724341381183913
+            },
+            "metricas": {
+              "diametro_equivalente": 20.477542220202583,
+              "perimetro": 72.6353759765625,
+              "circularidad": 0.7844387296288617
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.163102"
+          },
+          {
+            "id": 5,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.8470049500465393,
+            "bbox": {
+              "x1": 182.4248046875,
+              "y1": 209.36886596679688,
+              "x2": 218.78973388671875,
+              "y2": 243.91043090820312,
+              "centro_x": 200.60726928710938,
+              "centro_y": 226.6396484375,
+              "ancho": 36.36492919921875,
+              "alto": 34.54156494140625,
+              "area": 1256.1015635244548,
+              "relacion_aspecto": 1.0527875404865275
+            },
+            "metricas": {
+              "diametro_equivalente": 39.99147637788586,
+              "perimetro": 141.81298828125,
+              "circularidad": 0.7848788079032987
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.163116"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 5,
+          "conteo_por_clase": {
+            "Spirulina": 2,
+            "Dunaliella": 1,
+            "Chlorella": 2
+          },
+          "densidad": 1.220703125e-05,
+          "cobertura": 1.2140233750915286,
+          "area_total": 4972.639744374901,
+          "confianza": {
+            "promedio": 0.9075637698173523,
+            "std": 0.03337162798510112,
+            "min": 0.8470049500465393,
+            "max": 0.9384821057319641,
+            "mediana": 0.9143872857093811,
+            "histograma": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "tamano": {
+            "area_promedio": 994.5279488749802,
+            "area_std": 537.9621099256445,
+            "area_min": 329.3408040255308,
+            "area_max": 1868.6140954941511,
+            "diametro_promedio": 34.20207172943359,
+            "diametro_std": 9.82296300851504,
+            "histograma_areas": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Spirulina",
+            "clase_menoritaria": "Dunaliella",
+            "indice_diversidad": 0.6,
+            "uniformidad": 0.717157287525381
+          },
+          "estadisticas_clases": {
+            "Spirulina": {
+              "conteo": 2,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.9197958707809448,
+                "std": 0.018686234951019287,
+                "min": 0.9011096358299255,
+                "max": 0.9384821057319641,
+                "mediana": 0.9197958707809448
+              },
+              "tamano": {
+                "area_promedio": 631.939444091171,
+                "area_std": 302.5986400656402,
+                "area_min": 329.3408040255308,
+                "area_max": 934.5380841568112,
+                "diametro_promedio": 27.486168339897226,
+                "diametro_std": 7.008626119694641
+              },
+              "densidad_relativa": 0.4
+            },
+            "Dunaliella": {
+              "conteo": 1,
+              "porcentaje": 20.0,
+              "confianza": {
+                "promedio": 0.9368348717689514,
+                "std": 0.0,
+                "min": 0.9368348717689514,
+                "max": 0.9368348717689514,
+                "mediana": 0.9368348717689514
+              },
+              "tamano": {
+                "area_promedio": 584.045197173953,
+                "area_std": 0.0,
+                "area_min": 584.045197173953,
+                "area_max": 584.045197173953,
+                "diametro_promedio": 27.26956987109482,
+                "diametro_std": 0.0
+              },
+              "densidad_relativa": 0.2
+            },
+            "Chlorella": {
+              "conteo": 2,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.8806961178779602,
+                "std": 0.0336911678314209,
+                "min": 0.8470049500465393,
+                "max": 0.9143872857093811,
+                "mediana": 0.8806961178779602
+              },
+              "tamano": {
+                "area_promedio": 1562.357829509303,
+                "area_std": 306.25626598484814,
+                "area_min": 1256.1015635244548,
+                "area_max": 1868.6140954941511,
+                "diametro_promedio": 44.384226048139325,
+                "diametro_std": 4.392749670253469
+              },
+              "densidad_relativa": 0.4
+            }
+          },
+          "resumen": "5 células detectadas, 1.21% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:22.164125",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0002.jpg",
+      "nombre": "test_0002.jpg",
+      "detecciones": 10,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 10,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.949998140335083,
+            "bbox": {
+              "x1": 530.6214599609375,
+              "y1": 166.49368286132812,
+              "x2": 556.4862060546875,
+              "y2": 190.89352416992188,
+              "centro_x": 543.5538330078125,
+              "centro_y": 178.693603515625,
+              "ancho": 25.86474609375,
+              "alto": 24.39984130859375,
+              "area": 631.0957001745701,
+              "relacion_aspecto": 1.0600374718273393
+            },
+            "metricas": {
+              "diametro_equivalente": 28.34671060237128,
+              "perimetro": 100.5291748046875,
+              "circularidad": 0.784731073393996
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611581"
+          },
+          {
+            "id": 2,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9002926349639893,
+            "bbox": {
+              "x1": 428.27960205078125,
+              "y1": 544.66943359375,
+              "x2": 454.25970458984375,
+              "y2": 571.0162353515625,
+              "centro_x": 441.2696533203125,
+              "centro_y": 557.8428344726562,
+              "ancho": 25.9801025390625,
+              "alto": 26.3468017578125,
+              "area": 684.4926112443209,
+              "relacion_aspecto": 0.9860818317866128
+            },
+            "metricas": {
+              "diametro_equivalente": 29.521569414841444,
+              "perimetro": 104.65380859375,
+              "circularidad": 0.785359592498021
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611606"
+          },
+          {
+            "id": 3,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8777526021003723,
+            "bbox": {
+              "x1": 208.07852172851562,
+              "y1": 438.65283203125,
+              "x2": 234.45437622070312,
+              "y2": 464.3939208984375,
+              "centro_x": 221.26644897460938,
+              "centro_y": 451.52337646484375,
+              "ancho": 26.3758544921875,
+              "alto": 25.7410888671875,
+              "area": 678.9432144314051,
+              "relacion_aspecto": 1.0246596260272869
+            },
+            "metricas": {
+              "diametro_equivalente": 29.401655552768965,
+              "perimetro": 104.23388671875,
+              "circularidad": 0.7852816545762444
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611621"
+          },
+          {
+            "id": 4,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8690678477287292,
+            "bbox": {
+              "x1": 72.00262451171875,
+              "y1": 434.9711608886719,
+              "x2": 104.66140747070312,
+              "y2": 466.4769592285156,
+              "centro_x": 88.33201599121094,
+              "centro_y": 450.72406005859375,
+              "ancho": 32.658782958984375,
+              "alto": 31.50579833984375,
+              "area": 1028.9410299304873,
+              "relacion_aspecto": 1.0365959499487594
+            },
+            "metricas": {
+              "diametro_equivalente": 36.19514343814682,
+              "perimetro": 128.32916259765625,
+              "circularidad": 0.7851445651898309
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611636"
+          },
+          {
+            "id": 5,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8531454205513,
+            "bbox": {
+              "x1": 152.24273681640625,
+              "y1": 65.87200164794922,
+              "x2": 191.97222900390625,
+              "y2": 106.11157989501953,
+              "centro_x": 172.10748291015625,
+              "centro_y": 85.99179077148438,
+              "ancho": 39.7294921875,
+              "alto": 40.23957824707031,
+              "area": 1598.698009595275,
+              "relacion_aspecto": 0.987323772221508
+            },
+            "metricas": {
+              "diametro_equivalente": 45.1167987107474,
+              "perimetro": 159.93814086914062,
+              "circularidad": 0.7853662088482533
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611650"
+          },
+          {
+            "id": 6,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8480737805366516,
+            "bbox": {
+              "x1": 535.20751953125,
+              "y1": 504.4139709472656,
+              "x2": 574.958984375,
+              "y2": 544.2550048828125,
+              "centro_x": 555.083251953125,
+              "centro_y": 524.3344879150391,
+              "ancho": 39.75146484375,
+              "alto": 39.841033935546875,
+              "area": 1583.7394598275423,
+              "relacion_aspecto": 0.9977518381691154
+            },
+            "metricas": {
+              "diametro_equivalente": 44.90523030572199,
+              "perimetro": 159.18499755859375,
+              "circularidad": 0.7853971687665563
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611665"
+          },
+          {
+            "id": 7,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8250999450683594,
+            "bbox": {
+              "x1": 121.18936920166016,
+              "y1": 478.29888916015625,
+              "x2": 152.76779174804688,
+              "y2": 508.54669189453125,
+              "centro_x": 136.97858047485352,
+              "centro_y": 493.42279052734375,
+              "ancho": 31.57842254638672,
+              "alto": 30.247802734375,
+              "area": 955.1778958458453,
+              "relacion_aspecto": 1.0439906271439525
+            },
+            "metricas": {
+              "diametro_equivalente": 34.87363286564585,
+              "perimetro": 123.65245056152344,
+              "circularidad": 0.7850343720308229
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611679"
+          },
+          {
+            "id": 8,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.8083718419075012,
+            "bbox": {
+              "x1": 491.6375427246094,
+              "y1": 235.06069946289062,
+              "x2": 535.9686279296875,
+              "y2": 278.1641540527344,
+              "centro_x": 513.8030853271484,
+              "centro_y": 256.6124267578125,
+              "ancho": 44.331085205078125,
+              "alto": 43.10345458984375,
+              "area": 1910.822918055579,
+              "relacion_aspecto": 1.0284810261014121
+            },
+            "metricas": {
+              "diametro_equivalente": 49.324793991000114,
+              "perimetro": 174.86907958984375,
+              "circularidad": 0.7852433319244735
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611694"
+          },
+          {
+            "id": 9,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7788868546485901,
+            "bbox": {
+              "x1": 332.828125,
+              "y1": 355.4222412109375,
+              "x2": 376.722412109375,
+              "y2": 398.8455810546875,
+              "centro_x": 354.7752685546875,
+              "centro_y": 377.1339111328125,
+              "ancho": 43.894287109375,
+              "alto": 43.42333984375,
+              "area": 1906.0365463495255,
+              "relacion_aspecto": 1.0108454869505572
+            },
+            "metricas": {
+              "diametro_equivalente": 49.26297904636555,
+              "perimetro": 174.63525390625,
+              "circularidad": 0.7853753163232495
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611709"
+          },
+          {
+            "id": 10,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.7493086457252502,
+            "bbox": {
+              "x1": 187.37640380859375,
+              "y1": 360.51409912109375,
+              "x2": 231.6861572265625,
+              "y2": 404.50921630859375,
+              "centro_x": 209.53128051757812,
+              "centro_y": 382.51165771484375,
+              "ancho": 44.30975341796875,
+              "alto": 43.9951171875,
+              "area": 1949.4127941727638,
+              "relacion_aspecto": 1.0071516170562251
+            },
+            "metricas": {
+              "diametro_equivalente": 49.82037192307411,
+              "perimetro": 176.6097412109375,
+              "circularidad": 0.785388192413318
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.611723"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 10,
+          "conteo_por_clase": {
+            "Spirulina": 1,
+            "Dunaliella": 7,
+            "Chlorella": 2
+          },
+          "densidad": 2.44140625e-05,
+          "cobertura": 3.1560937938543248,
+          "area_total": 12927.360179627314,
+          "confianza": {
+            "promedio": 0.8459997713565827,
+            "std": 0.05573607197456571,
+            "min": 0.7493086457252502,
+            "max": 0.949998140335083,
+            "mediana": 0.8506096005439758,
+            "histograma": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 1292.7360179627315,
+            "area_std": 523.0384235622197,
+            "area_min": 631.0957001745701,
+            "area_max": 1949.4127941727638,
+            "diametro_promedio": 39.676888585068355,
+            "diametro_std": 8.468006328628237,
+            "histograma_areas": [
+              3,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              3
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Dunaliella",
+            "clase_menoritaria": "Spirulina",
+            "indice_diversidad": 0.3,
+            "uniformidad": 0.21259921259881898
+          },
+          "estadisticas_clases": {
+            "Spirulina": {
+              "conteo": 1,
+              "porcentaje": 10.0,
+              "confianza": {
+                "promedio": 0.949998140335083,
+                "std": 0.0,
+                "min": 0.949998140335083,
+                "max": 0.949998140335083,
+                "mediana": 0.949998140335083
+              },
+              "tamano": {
+                "area_promedio": 631.0957001745701,
+                "area_std": 0.0,
+                "area_min": 631.0957001745701,
+                "area_max": 631.0957001745701,
+                "diametro_promedio": 28.34671060237128,
+                "diametro_std": 0.0
+              },
+              "densidad_relativa": 0.1
+            },
+            "Dunaliella": {
+              "conteo": 7,
+              "porcentaje": 70.0,
+              "confianza": {
+                "promedio": 0.8461058395249503,
+                "std": 0.04524434143700499,
+                "min": 0.7493086457252502,
+                "max": 0.9002926349639893,
+                "mediana": 0.8531454205513
+              },
+              "tamano": {
+                "area_promedio": 1211.3435735782343,
+                "area_std": 461.887733869793,
+                "area_min": 678.9432144314051,
+                "area_max": 1949.4127941727638,
+                "diametro_promedio": 38.547771744420935,
+                "diametro_std": 7.509982268996279
+              },
+              "densidad_relativa": 0.7
+            },
+            "Chlorella": {
+              "conteo": 2,
+              "porcentaje": 20.0,
+              "confianza": {
+                "promedio": 0.7936293482780457,
+                "std": 0.014742493629455566,
+                "min": 0.7788868546485901,
+                "max": 0.8083718419075012,
+                "mediana": 0.7936293482780457
+              },
+              "tamano": {
+                "area_promedio": 1908.4297322025523,
+                "area_std": 2.3931858530268073,
+                "area_min": 1906.0365463495255,
+                "area_max": 1910.822918055579,
+                "diametro_promedio": 49.29388651868283,
+                "diametro_std": 0.030907472317281304
+              },
+              "densidad_relativa": 0.2
+            }
+          },
+          "resumen": "10 células detectadas, 3.16% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:22.612724",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0000.jpg",
+      "nombre": "test_0000.jpg",
+      "detecciones": 15,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 15,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9217000603675842,
+            "bbox": {
+              "x1": 334.10205078125,
+              "y1": 240.93539428710938,
+              "x2": 358.93841552734375,
+              "y2": 265.1213684082031,
+              "centro_x": 346.5202331542969,
+              "centro_y": 253.02838134765625,
+              "ancho": 24.83636474609375,
+              "alto": 24.18597412109375,
+              "area": 600.6916750110686,
+              "relacion_aspecto": 1.0268912313286882
+            },
+            "metricas": {
+              "diametro_equivalente": 27.655458680291225,
+              "perimetro": 98.044677734375,
+              "circularidad": 0.785259918098804
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963024"
+          },
+          {
+            "id": 2,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9125555157661438,
+            "bbox": {
+              "x1": 280.1883544921875,
+              "y1": 497.6295166015625,
+              "x2": 310.82470703125,
+              "y2": 527.187744140625,
+              "centro_x": 295.50653076171875,
+              "centro_y": 512.4086303710938,
+              "ancho": 30.6363525390625,
+              "alto": 29.5582275390625,
+              "area": 905.5562793165445,
+              "relacion_aspecto": 1.0364746160295035
+            },
+            "metricas": {
+              "diametro_equivalente": 33.95570739668171,
+              "perimetro": 120.38916015625,
+              "circularidad": 0.7851462139927126
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963048"
+          },
+          {
+            "id": 3,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9054069519042969,
+            "bbox": {
+              "x1": 441.9409484863281,
+              "y1": 367.50946044921875,
+              "x2": 464.2529602050781,
+              "y2": 389.79046630859375,
+              "centro_x": 453.0969543457031,
+              "centro_y": 378.64996337890625,
+              "ancho": 22.31201171875,
+              "alto": 22.281005859375,
+              "area": 497.1340638399124,
+              "relacion_aspecto": 1.0013915825690587
+            },
+            "metricas": {
+              "diametro_equivalente": 25.158909934968793,
+              "perimetro": 89.18603515625,
+              "circularidad": 0.7853977836947321
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963063"
+          },
+          {
+            "id": 4,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.904981255531311,
+            "bbox": {
+              "x1": 104.09332275390625,
+              "y1": 503.4173889160156,
+              "x2": 130.99929809570312,
+              "y2": 529.4078369140625,
+              "centro_x": 117.54631042480469,
+              "centro_y": 516.4126129150391,
+              "ancho": 26.905975341796875,
+              "alto": 25.990447998046875,
+              "area": 699.2983529577032,
+              "relacion_aspecto": 1.035225531465206
+            },
+            "metricas": {
+              "diametro_equivalente": 29.839140680554376,
+              "perimetro": 105.7928466796875,
+              "circularidad": 0.7851628861635654
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963086"
+          },
+          {
+            "id": 5,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.895989179611206,
+            "bbox": {
+              "x1": 126.79353332519531,
+              "y1": 305.8184814453125,
+              "x2": 156.4904327392578,
+              "y2": 334.9241943359375,
+              "centro_x": 141.64198303222656,
+              "centro_y": 320.371337890625,
+              "ancho": 29.6968994140625,
+              "alto": 29.105712890625,
+              "area": 864.3494280874729,
+              "relacion_aspecto": 1.0203117005125109
+            },
+            "metricas": {
+              "diametro_equivalente": 33.17414463569773,
+              "perimetro": 117.605224609375,
+              "circularidad": 0.7853187770734799
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963100"
+          },
+          {
+            "id": 6,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.86489337682724,
+            "bbox": {
+              "x1": 330.681640625,
+              "y1": 346.9453125,
+              "x2": 356.87841796875,
+              "y2": 373.67242431640625,
+              "centro_x": 343.780029296875,
+              "centro_y": 360.3088684082031,
+              "ancho": 26.19677734375,
+              "alto": 26.72711181640625,
+              "area": 700.1641972959042,
+              "relacion_aspecto": 0.9801574342824911
+            },
+            "metricas": {
+              "diametro_equivalente": 29.85760780445911,
+              "perimetro": 105.8477783203125,
+              "circularidad": 0.7853192980729149
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963114"
+          },
+          {
+            "id": 7,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8352824449539185,
+            "bbox": {
+              "x1": 536.456787109375,
+              "y1": 151.68284606933594,
+              "x2": 567.741455078125,
+              "y2": 182.2634735107422,
+              "centro_x": 552.09912109375,
+              "centro_y": 166.97315979003906,
+              "ancho": 31.28466796875,
+              "alto": 30.58062744140625,
+              "area": 956.7047757804394,
+              "relacion_aspecto": 1.0230224356479514
+            },
+            "metricas": {
+              "diametro_equivalente": 34.901494998934396,
+              "perimetro": 123.7305908203125,
+              "circularidad": 0.7852964469886895
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963128"
+          },
+          {
+            "id": 8,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.7962141633033752,
+            "bbox": {
+              "x1": 368.88262939453125,
+              "y1": 432.0216064453125,
+              "x2": 417.77178955078125,
+              "y2": 478.8221435546875,
+              "centro_x": 393.32720947265625,
+              "centro_y": 455.421875,
+              "ancho": 48.88916015625,
+              "alto": 46.800537109375,
+              "area": 2288.038954138756,
+              "relacion_aspecto": 1.0446281853986803
+            },
+            "metricas": {
+              "diametro_equivalente": 53.97426865001459,
+              "perimetro": 191.37939453125,
+              "circularidad": 0.7850239841889591
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963142"
+          },
+          {
+            "id": 9,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7655935287475586,
+            "bbox": {
+              "x1": 403.04888916015625,
+              "y1": 526.78173828125,
+              "x2": 446.4000244140625,
+              "y2": 569.26220703125,
+              "centro_x": 424.7244567871094,
+              "centro_y": 548.02197265625,
+              "ancho": 43.35113525390625,
+              "alto": 42.48046875,
+              "area": 1841.5765464305878,
+              "relacion_aspecto": 1.0204956896551725
+            },
+            "metricas": {
+              "diametro_equivalente": 48.422805407909145,
+              "perimetro": 171.6632080078125,
+              "circularidad": 0.7853173470724724
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963156"
+          },
+          {
+            "id": 10,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7193354964256287,
+            "bbox": {
+              "x1": 71.26426696777344,
+              "y1": 484.099609375,
+              "x2": 99.80326843261719,
+              "y2": 512.0905151367188,
+              "centro_x": 85.53376770019531,
+              "centro_y": 498.0950622558594,
+              "ancho": 28.53900146484375,
+              "alto": 27.99090576171875,
+              "area": 798.8325005359948,
+              "relacion_aspecto": 1.0195812064029237
+            },
+            "metricas": {
+              "diametro_equivalente": 31.892085684415523,
+              "perimetro": 113.059814453125,
+              "circularidad": 0.7853243311428348
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963170"
+          },
+          {
+            "id": 11,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.676575779914856,
+            "bbox": {
+              "x1": 134.4647216796875,
+              "y1": 560.98193359375,
+              "x2": 165.1142578125,
+              "y2": 590.091796875,
+              "centro_x": 149.78948974609375,
+              "centro_y": 575.536865234375,
+              "ancho": 30.6495361328125,
+              "alto": 29.10986328125,
+              "area": 892.2038064599037,
+              "relacion_aspecto": 1.0528917926094905
+            },
+            "metricas": {
+              "diametro_equivalente": 33.70443840724819,
+              "perimetro": 119.518798828125,
+              "circularidad": 0.7848768074438804
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963184"
+          },
+          {
+            "id": 12,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.657829225063324,
+            "bbox": {
+              "x1": 391.1082458496094,
+              "y1": 238.35336303710938,
+              "x2": 426.2431335449219,
+              "y2": 271.1786804199219,
+              "centro_x": 408.6756896972656,
+              "centro_y": 254.76602172851562,
+              "ancho": 35.1348876953125,
+              "alto": 32.8253173828125,
+              "area": 1153.3138398081064,
+              "relacion_aspecto": 1.0703594206132276
+            },
+            "metricas": {
+              "diametro_equivalente": 38.32029212224296,
+              "perimetro": 135.92041015625,
+              "circularidad": 0.7844910890255024
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963198"
+          },
+          {
+            "id": 13,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.6088429093360901,
+            "bbox": {
+              "x1": 556.501953125,
+              "y1": 340.7041931152344,
+              "x2": 592.908935546875,
+              "y2": 377.0636901855469,
+              "centro_x": 574.7054443359375,
+              "centro_y": 358.8839416503906,
+              "ancho": 36.406982421875,
+              "alto": 36.3594970703125,
+              "area": 1323.7395707070827,
+              "relacion_aspecto": 1.0013059958302137
+            },
+            "metricas": {
+              "diametro_equivalente": 41.05408101949191,
+              "perimetro": 145.532958984375,
+              "circularidad": 0.7853978289356895
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963214"
+          },
+          {
+            "id": 14,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.605338454246521,
+            "bbox": {
+              "x1": 416.5791015625,
+              "y1": 134.35720825195312,
+              "x2": 463.9656982421875,
+              "y2": 181.16744995117188,
+              "centro_x": 440.27239990234375,
+              "centro_y": 157.7623291015625,
+              "ancho": 47.3865966796875,
+              "alto": 46.81024169921875,
+              "area": 2218.1780438795686,
+              "relacion_aspecto": 1.012312582878169
+            },
+            "metricas": {
+              "diametro_equivalente": 53.14388020017691,
+              "perimetro": 188.3936767578125,
+              "circularidad": 0.7853687600125234
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:22.963228"
+          },
+          {
+            "id": 15,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.40407100319862366,
+            "bbox": {
+              "x1": 492.96868896484375,
+              "y1": 87.60452270507812,
+              "x2": 521.9390258789062,
+              "y2": 115.072998046875,
+              "centro_x": 507.453857421875,
+              "centro_y": 101.33876037597656,
+              "ancho": 28.9703369140625,
+              "alto": 27.468475341796875,
+              "area": 795.7709851674736,
+              "relacion_aspecto": 1.0546758257812856
+            },
+            "metricas": {
+              "diametro_equivalente": 31.830914012451576,
+              "perimetro": 112.87762451171875,
+              "circularidad": 0.784842010811618
+            },
+            "estado": "baja_confianza",
+            "timestamp": "2026-01-11T20:42:22.963241"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 15,
+          "conteo_por_clase": {
+            "Dunaliella": 5,
+            "Spirulina": 4,
+            "Chlorella": 6
+          },
+          "densidad": 3.662109375e-05,
+          "cobertura": 4.037000248880986,
+          "area_total": 16535.55301941652,
+          "confianza": {
+            "promedio": 0.7649739563465119,
+            "std": 0.14611041366953262,
+            "min": 0.40407100319862366,
+            "max": 0.9217000603675842,
+            "mediana": 0.7962141633033752,
+            "histograma": [
+              1,
+              0,
+              0,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              5
+            ]
+          },
+          "tamano": {
+            "area_promedio": 1102.3702012944345,
+            "area_std": 550.0307912183979,
+            "area_min": 497.1340638399124,
+            "area_max": 2288.038954138756,
+            "diametro_promedio": 36.45901530903587,
+            "diametro_std": 8.620993905648188,
+            "histograma_areas": [
+              2,
+              4,
+              4,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Chlorella",
+            "clase_menoritaria": "Spirulina",
+            "indice_diversidad": 0.2,
+            "uniformidad": 0.8367006838144548
+          },
+          "estadisticas_clases": {
+            "Dunaliella": {
+              "conteo": 5,
+              "porcentaje": 33.33333333333333,
+              "confianza": {
+                "promedio": 0.8046856999397278,
+                "std": 0.10776323770789702,
+                "min": 0.605338454246521,
+                "max": 0.9217000603675842,
+                "mediana": 0.8352824449539185
+              },
+              "tamano": {
+                "area_promedio": 1352.7555292211473,
+                "area_std": 744.5861804274306,
+                "area_min": 600.6916750110686,
+                "area_max": 2288.038954138756,
+                "diametro_promedio": 39.906542066775245,
+                "diametro_std": 11.395162764796533
+              },
+              "densidad_relativa": 0.3333333333333333
+            },
+            "Spirulina": {
+              "conteo": 4,
+              "porcentaje": 26.666666666666668,
+              "confianza": {
+                "promedio": 0.9047332257032394,
+                "std": 0.005877116420435729,
+                "min": 0.895989179611206,
+                "max": 0.9125555157661438,
+                "mediana": 0.905194103717804
+              },
+              "tamano": {
+                "area_promedio": 741.5845310504083,
+                "area_std": 160.85871592106218,
+                "area_min": 497.1340638399124,
+                "area_max": 905.5562793165445,
+                "diametro_promedio": 30.531975661975654,
+                "diametro_std": 3.466008204518192
+              },
+              "densidad_relativa": 0.26666666666666666
+            },
+            "Chlorella": {
+              "conteo": 6,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.6387079904476801,
+                "std": 0.11572003895706413,
+                "min": 0.40407100319862366,
+                "max": 0.7655935287475586,
+                "mediana": 0.66720250248909
+              },
+              "tamano": {
+                "area_promedio": 1134.2395415181916,
+                "area_std": 370.1891120900371,
+                "area_min": 795.7709851674736,
+                "area_max": 1841.5765464305878,
+                "diametro_promedio": 37.53743610895989,
+                "diametro_std": 5.924485448458503
+              },
+              "densidad_relativa": 0.4
+            }
+          },
+          "resumen": "15 células detectadas, 4.04% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:22.964233",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0001.jpg",
+      "nombre": "test_0001.jpg",
+      "detecciones": 5,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 5,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9384821057319641,
+            "bbox": {
+              "x1": 208.471923828125,
+              "y1": 427.21246337890625,
+              "x2": 239.84506225585938,
+              "y2": 457.00030517578125,
+              "centro_x": 224.1584930419922,
+              "centro_y": 442.10638427734375,
+              "ancho": 31.373138427734375,
+              "alto": 29.787841796875,
+              "area": 934.5380841568112,
+              "relacion_aspecto": 1.053219586758571
+            },
+            "metricas": {
+              "diametro_equivalente": 34.494794459591866,
+              "perimetro": 122.32196044921875,
+              "circularidad": 0.7848704937903858
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.310352"
+          },
+          {
+            "id": 2,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9368348717689514,
+            "bbox": {
+              "x1": 96.65536499023438,
+              "y1": 329.7532958984375,
+              "x2": 121.37008666992188,
+              "y2": 353.384765625,
+              "centro_x": 109.01272583007812,
+              "centro_y": 341.56903076171875,
+              "ancho": 24.7147216796875,
+              "alto": 23.6314697265625,
+              "area": 584.045197173953,
+              "relacion_aspecto": 1.0458393813698093
+            },
+            "metricas": {
+              "diametro_equivalente": 27.26956987109482,
+              "perimetro": 96.6923828125,
+              "circularidad": 0.7850038656385667
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.310375"
+          },
+          {
+            "id": 3,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.9143872857093811,
+            "bbox": {
+              "x1": 369.49871826171875,
+              "y1": 303.6460876464844,
+              "x2": 413.51959228515625,
+              "y2": 346.0944519042969,
+              "centro_x": 391.5091552734375,
+              "centro_y": 324.8702697753906,
+              "ancho": 44.0208740234375,
+              "alto": 42.4483642578125,
+              "area": 1868.6140954941511,
+              "relacion_aspecto": 1.0370452382116369
+            },
+            "metricas": {
+              "diametro_equivalente": 48.7769757183928,
+              "perimetro": 172.9384765625,
+              "circularidad": 0.7851384147365581
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.310391"
+          },
+          {
+            "id": 4,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.9011096358299255,
+            "bbox": {
+              "x1": 381.8875732421875,
+              "y1": 542.097412109375,
+              "x2": 400.68109130859375,
+              "y2": 559.62158203125,
+              "centro_x": 391.2843322753906,
+              "centro_y": 550.8594970703125,
+              "ancho": 18.79351806640625,
+              "alto": 17.524169921875,
+              "area": 329.3408040255308,
+              "relacion_aspecto": 1.0724341381183913
+            },
+            "metricas": {
+              "diametro_equivalente": 20.477542220202583,
+              "perimetro": 72.6353759765625,
+              "circularidad": 0.7844387296288617
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.310404"
+          },
+          {
+            "id": 5,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.8470049500465393,
+            "bbox": {
+              "x1": 182.4248046875,
+              "y1": 209.36886596679688,
+              "x2": 218.78973388671875,
+              "y2": 243.91043090820312,
+              "centro_x": 200.60726928710938,
+              "centro_y": 226.6396484375,
+              "ancho": 36.36492919921875,
+              "alto": 34.54156494140625,
+              "area": 1256.1015635244548,
+              "relacion_aspecto": 1.0527875404865275
+            },
+            "metricas": {
+              "diametro_equivalente": 39.99147637788586,
+              "perimetro": 141.81298828125,
+              "circularidad": 0.7848788079032987
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.310428"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 5,
+          "conteo_por_clase": {
+            "Spirulina": 2,
+            "Dunaliella": 1,
+            "Chlorella": 2
+          },
+          "densidad": 1.220703125e-05,
+          "cobertura": 1.2140233750915286,
+          "area_total": 4972.639744374901,
+          "confianza": {
+            "promedio": 0.9075637698173523,
+            "std": 0.03337162798510112,
+            "min": 0.8470049500465393,
+            "max": 0.9384821057319641,
+            "mediana": 0.9143872857093811,
+            "histograma": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "tamano": {
+            "area_promedio": 994.5279488749802,
+            "area_std": 537.9621099256445,
+            "area_min": 329.3408040255308,
+            "area_max": 1868.6140954941511,
+            "diametro_promedio": 34.20207172943359,
+            "diametro_std": 9.82296300851504,
+            "histograma_areas": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Spirulina",
+            "clase_menoritaria": "Dunaliella",
+            "indice_diversidad": 0.6,
+            "uniformidad": 0.717157287525381
+          },
+          "estadisticas_clases": {
+            "Spirulina": {
+              "conteo": 2,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.9197958707809448,
+                "std": 0.018686234951019287,
+                "min": 0.9011096358299255,
+                "max": 0.9384821057319641,
+                "mediana": 0.9197958707809448
+              },
+              "tamano": {
+                "area_promedio": 631.939444091171,
+                "area_std": 302.5986400656402,
+                "area_min": 329.3408040255308,
+                "area_max": 934.5380841568112,
+                "diametro_promedio": 27.486168339897226,
+                "diametro_std": 7.008626119694641
+              },
+              "densidad_relativa": 0.4
+            },
+            "Dunaliella": {
+              "conteo": 1,
+              "porcentaje": 20.0,
+              "confianza": {
+                "promedio": 0.9368348717689514,
+                "std": 0.0,
+                "min": 0.9368348717689514,
+                "max": 0.9368348717689514,
+                "mediana": 0.9368348717689514
+              },
+              "tamano": {
+                "area_promedio": 584.045197173953,
+                "area_std": 0.0,
+                "area_min": 584.045197173953,
+                "area_max": 584.045197173953,
+                "diametro_promedio": 27.26956987109482,
+                "diametro_std": 0.0
+              },
+              "densidad_relativa": 0.2
+            },
+            "Chlorella": {
+              "conteo": 2,
+              "porcentaje": 40.0,
+              "confianza": {
+                "promedio": 0.8806961178779602,
+                "std": 0.0336911678314209,
+                "min": 0.8470049500465393,
+                "max": 0.9143872857093811,
+                "mediana": 0.8806961178779602
+              },
+              "tamano": {
+                "area_promedio": 1562.357829509303,
+                "area_std": 306.25626598484814,
+                "area_min": 1256.1015635244548,
+                "area_max": 1868.6140954941511,
+                "diametro_promedio": 44.384226048139325,
+                "diametro_std": 4.392749670253469
+              },
+              "densidad_relativa": 0.4
+            }
+          },
+          "resumen": "5 células detectadas, 1.21% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:23.311363",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\PythonProjects\\microalgas_detector\\datos\\dataset_prueba_procesado\\images\\test\\test_0002.jpg",
+      "nombre": "test_0002.jpg",
+      "detecciones": 10,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 10,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Spirulina",
+            "clase_id": 1,
+            "confianza": 0.949998140335083,
+            "bbox": {
+              "x1": 530.6214599609375,
+              "y1": 166.49368286132812,
+              "x2": 556.4862060546875,
+              "y2": 190.89352416992188,
+              "centro_x": 543.5538330078125,
+              "centro_y": 178.693603515625,
+              "ancho": 25.86474609375,
+              "alto": 24.39984130859375,
+              "area": 631.0957001745701,
+              "relacion_aspecto": 1.0600374718273393
+            },
+            "metricas": {
+              "diametro_equivalente": 28.34671060237128,
+              "perimetro": 100.5291748046875,
+              "circularidad": 0.784731073393996
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672665"
+          },
+          {
+            "id": 2,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.9002926349639893,
+            "bbox": {
+              "x1": 428.27960205078125,
+              "y1": 544.66943359375,
+              "x2": 454.25970458984375,
+              "y2": 571.0162353515625,
+              "centro_x": 441.2696533203125,
+              "centro_y": 557.8428344726562,
+              "ancho": 25.9801025390625,
+              "alto": 26.3468017578125,
+              "area": 684.4926112443209,
+              "relacion_aspecto": 0.9860818317866128
+            },
+            "metricas": {
+              "diametro_equivalente": 29.521569414841444,
+              "perimetro": 104.65380859375,
+              "circularidad": 0.785359592498021
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672687"
+          },
+          {
+            "id": 3,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8777526021003723,
+            "bbox": {
+              "x1": 208.07852172851562,
+              "y1": 438.65283203125,
+              "x2": 234.45437622070312,
+              "y2": 464.3939208984375,
+              "centro_x": 221.26644897460938,
+              "centro_y": 451.52337646484375,
+              "ancho": 26.3758544921875,
+              "alto": 25.7410888671875,
+              "area": 678.9432144314051,
+              "relacion_aspecto": 1.0246596260272869
+            },
+            "metricas": {
+              "diametro_equivalente": 29.401655552768965,
+              "perimetro": 104.23388671875,
+              "circularidad": 0.7852816545762444
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672701"
+          },
+          {
+            "id": 4,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8690678477287292,
+            "bbox": {
+              "x1": 72.00262451171875,
+              "y1": 434.9711608886719,
+              "x2": 104.66140747070312,
+              "y2": 466.4769592285156,
+              "centro_x": 88.33201599121094,
+              "centro_y": 450.72406005859375,
+              "ancho": 32.658782958984375,
+              "alto": 31.50579833984375,
+              "area": 1028.9410299304873,
+              "relacion_aspecto": 1.0365959499487594
+            },
+            "metricas": {
+              "diametro_equivalente": 36.19514343814682,
+              "perimetro": 128.32916259765625,
+              "circularidad": 0.7851445651898309
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672715"
+          },
+          {
+            "id": 5,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8531454205513,
+            "bbox": {
+              "x1": 152.24273681640625,
+              "y1": 65.87200164794922,
+              "x2": 191.97222900390625,
+              "y2": 106.11157989501953,
+              "centro_x": 172.10748291015625,
+              "centro_y": 85.99179077148438,
+              "ancho": 39.7294921875,
+              "alto": 40.23957824707031,
+              "area": 1598.698009595275,
+              "relacion_aspecto": 0.987323772221508
+            },
+            "metricas": {
+              "diametro_equivalente": 45.1167987107474,
+              "perimetro": 159.93814086914062,
+              "circularidad": 0.7853662088482533
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672729"
+          },
+          {
+            "id": 6,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8480737805366516,
+            "bbox": {
+              "x1": 535.20751953125,
+              "y1": 504.4139709472656,
+              "x2": 574.958984375,
+              "y2": 544.2550048828125,
+              "centro_x": 555.083251953125,
+              "centro_y": 524.3344879150391,
+              "ancho": 39.75146484375,
+              "alto": 39.841033935546875,
+              "area": 1583.7394598275423,
+              "relacion_aspecto": 0.9977518381691154
+            },
+            "metricas": {
+              "diametro_equivalente": 44.90523030572199,
+              "perimetro": 159.18499755859375,
+              "circularidad": 0.7853971687665563
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672751"
+          },
+          {
+            "id": 7,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.8250999450683594,
+            "bbox": {
+              "x1": 121.18936920166016,
+              "y1": 478.29888916015625,
+              "x2": 152.76779174804688,
+              "y2": 508.54669189453125,
+              "centro_x": 136.97858047485352,
+              "centro_y": 493.42279052734375,
+              "ancho": 31.57842254638672,
+              "alto": 30.247802734375,
+              "area": 955.1778958458453,
+              "relacion_aspecto": 1.0439906271439525
+            },
+            "metricas": {
+              "diametro_equivalente": 34.87363286564585,
+              "perimetro": 123.65245056152344,
+              "circularidad": 0.7850343720308229
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672765"
+          },
+          {
+            "id": 8,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.8083718419075012,
+            "bbox": {
+              "x1": 491.6375427246094,
+              "y1": 235.06069946289062,
+              "x2": 535.9686279296875,
+              "y2": 278.1641540527344,
+              "centro_x": 513.8030853271484,
+              "centro_y": 256.6124267578125,
+              "ancho": 44.331085205078125,
+              "alto": 43.10345458984375,
+              "area": 1910.822918055579,
+              "relacion_aspecto": 1.0284810261014121
+            },
+            "metricas": {
+              "diametro_equivalente": 49.324793991000114,
+              "perimetro": 174.86907958984375,
+              "circularidad": 0.7852433319244735
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672778"
+          },
+          {
+            "id": 9,
+            "clase": "Chlorella",
+            "clase_id": 0,
+            "confianza": 0.7788868546485901,
+            "bbox": {
+              "x1": 332.828125,
+              "y1": 355.4222412109375,
+              "x2": 376.722412109375,
+              "y2": 398.8455810546875,
+              "centro_x": 354.7752685546875,
+              "centro_y": 377.1339111328125,
+              "ancho": 43.894287109375,
+              "alto": 43.42333984375,
+              "area": 1906.0365463495255,
+              "relacion_aspecto": 1.0108454869505572
+            },
+            "metricas": {
+              "diametro_equivalente": 49.26297904636555,
+              "perimetro": 174.63525390625,
+              "circularidad": 0.7853753163232495
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672791"
+          },
+          {
+            "id": 10,
+            "clase": "Dunaliella",
+            "clase_id": 2,
+            "confianza": 0.7493086457252502,
+            "bbox": {
+              "x1": 187.37640380859375,
+              "y1": 360.51409912109375,
+              "x2": 231.6861572265625,
+              "y2": 404.50921630859375,
+              "centro_x": 209.53128051757812,
+              "centro_y": 382.51165771484375,
+              "ancho": 44.30975341796875,
+              "alto": 43.9951171875,
+              "area": 1949.4127941727638,
+              "relacion_aspecto": 1.0071516170562251
+            },
+            "metricas": {
+              "diametro_equivalente": 49.82037192307411,
+              "perimetro": 176.6097412109375,
+              "circularidad": 0.785388192413318
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T20:42:23.672804"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 10,
+          "conteo_por_clase": {
+            "Spirulina": 1,
+            "Dunaliella": 7,
+            "Chlorella": 2
+          },
+          "densidad": 2.44140625e-05,
+          "cobertura": 3.1560937938543248,
+          "area_total": 12927.360179627314,
+          "confianza": {
+            "promedio": 0.8459997713565827,
+            "std": 0.05573607197456571,
+            "min": 0.7493086457252502,
+            "max": 0.949998140335083,
+            "mediana": 0.8506096005439758,
+            "histograma": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 1292.7360179627315,
+            "area_std": 523.0384235622197,
+            "area_min": 631.0957001745701,
+            "area_max": 1949.4127941727638,
+            "diametro_promedio": 39.676888585068355,
+            "diametro_std": 8.468006328628237,
+            "histograma_areas": [
+              3,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              3
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Dunaliella",
+            "clase_menoritaria": "Spirulina",
+            "indice_diversidad": 0.3,
+            "uniformidad": 0.21259921259881898
+          },
+          "estadisticas_clases": {
+            "Spirulina": {
+              "conteo": 1,
+              "porcentaje": 10.0,
+              "confianza": {
+                "promedio": 0.949998140335083,
+                "std": 0.0,
+                "min": 0.949998140335083,
+                "max": 0.949998140335083,
+                "mediana": 0.949998140335083
+              },
+              "tamano": {
+                "area_promedio": 631.0957001745701,
+                "area_std": 0.0,
+                "area_min": 631.0957001745701,
+                "area_max": 631.0957001745701,
+                "diametro_promedio": 28.34671060237128,
+                "diametro_std": 0.0
+              },
+              "densidad_relativa": 0.1
+            },
+            "Dunaliella": {
+              "conteo": 7,
+              "porcentaje": 70.0,
+              "confianza": {
+                "promedio": 0.8461058395249503,
+                "std": 0.04524434143700499,
+                "min": 0.7493086457252502,
+                "max": 0.9002926349639893,
+                "mediana": 0.8531454205513
+              },
+              "tamano": {
+                "area_promedio": 1211.3435735782343,
+                "area_std": 461.887733869793,
+                "area_min": 678.9432144314051,
+                "area_max": 1949.4127941727638,
+                "diametro_promedio": 38.547771744420935,
+                "diametro_std": 7.509982268996279
+              },
+              "densidad_relativa": 0.7
+            },
+            "Chlorella": {
+              "conteo": 2,
+              "porcentaje": 20.0,
+              "confianza": {
+                "promedio": 0.7936293482780457,
+                "std": 0.014742493629455566,
+                "min": 0.7788868546485901,
+                "max": 0.8083718419075012,
+                "mediana": 0.7936293482780457
+              },
+              "tamano": {
+                "area_promedio": 1908.4297322025523,
+                "area_std": 2.3931858530268073,
+                "area_min": 1906.0365463495255,
+                "area_max": 1910.822918055579,
+                "diametro_promedio": 49.29388651868283,
+                "diametro_std": 0.030907472317281304
+              },
+              "densidad_relativa": 0.2
+            }
+          },
+          "resumen": "10 células detectadas, 3.16% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T20:42:23.673766",
+        "version_detector": "1.0"
+      }
+    }
+  ],
+  "errores": []
+}

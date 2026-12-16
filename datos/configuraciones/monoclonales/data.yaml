@@ -1,0 +1,23 @@
+# Configuración para cultivos monoclonales
+
+# Rutas
+path: ../procesados/monoclonales
+train: entrenamiento/images
+val: validacion/images
+test: prueba/images
+
+# Clases
+nc: 1  # Una sola especie
+names: ['Chlorella vulgaris']
+
+# Información adicional
+description: Dataset de microalgas monoclonales - Chlorella vulgaris
+version: 1.0
+created: 2024-01-01
+author: Laboratorio de Microalgas
+
+# Estadísticas (se completan automáticamente)
+# num_train: 0
+# num_val: 0
+# num_test: 0
+# classes_distribution: {}

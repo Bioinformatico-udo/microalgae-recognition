@@ -1,0 +1,7 @@
+Imagen,Detecciones,Clases,Confianza Promedio,Área Promedio
+test_0000.jpg,15,"Dunaliella,Chlorella,Spirulina",0.765,1102.4
+test_0001.jpg,5,"Dunaliella,Chlorella,Spirulina",0.908,994.5
+test_0002.jpg,10,"Dunaliella,Chlorella,Spirulina",0.846,1292.7
+test_0000.jpg,15,"Dunaliella,Chlorella,Spirulina",0.765,1102.4
+test_0001.jpg,5,"Dunaliella,Chlorella,Spirulina",0.908,994.5
+test_0002.jpg,10,"Dunaliella,Chlorella,Spirulina",0.846,1292.7

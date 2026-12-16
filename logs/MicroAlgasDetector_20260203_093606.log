@@ -1,0 +1,17 @@
+2026-02-03 09:36:06 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260203_093606.log
+2026-02-03 09:36:06 - root - INFO - Nivel de log: INFO
+2026-02-03 09:36:07 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
+2026-02-03 09:36:07 - __main__ - INFO - Aplicación iniciada correctamente
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Preparando dataset en: C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Tipo de cultivo: monoclonal
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Contenido del directorio: ['data.yaml', 'images', 'labels']
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Contenido de data.yaml: {'path': 'c:\\PythonProjects\\microalgas_detector\\datos\\dataset_tch_real_procesado', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Tetraselmis_chuii']}
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - train: 117 archivos
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - val: 25 archivos
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - train: 117 archivos
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - val: 25 archivos
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Total imágenes encontradas: 168
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Total etiquetas encontradas: 168
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Dataset preparado exitosamente: C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Iniciando entrenamiento para modelo: yolo11m_microalgas
+2026-02-03 09:37:22 - app.logica.entrenador - INFO - Comando completo: yolo train model=yolo11m.pt data=C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado\data.yaml epochs=25 imgsz=640 batch=16 workers=4 lr0=0.01 optimizer=SGD weight_decay=0.0 hsv_h=0.015 hsv_s=0.7 hsv_v=0.4 fliplr=0.5 scale=0.5 save_period=10 save=true project=C:\PythonProjects\microalgas_detector\modelos\entrenados name=yolo11m_microalgas

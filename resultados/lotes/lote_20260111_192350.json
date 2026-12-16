@@ -1,0 +1,2367 @@
+{
+  "exito": true,
+  "total_imagenes": 8,
+  "imagenes_procesadas": 8,
+  "total_detecciones": 62,
+  "resultados_por_imagen": [
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM1.png",
+      "nombre": "T_chuiiM1.png",
+      "detecciones": 5,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 5,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9991185069084167,
+            "bbox": {
+              "x1": 373.456298828125,
+              "y1": 146.70062255859375,
+              "x2": 469.489990234375,
+              "y2": 220.39419555664062,
+              "centro_x": 421.47314453125,
+              "centro_y": 183.5474090576172,
+              "ancho": 96.03369140625,
+              "alto": 73.69357299804688,
+              "area": 7077.065847918391,
+              "relacion_aspecto": 1.3031488025257671
+            },
+            "metricas": {
+              "diametro_equivalente": 94.92523425446144,
+              "perimetro": 339.45452880859375,
+              "circularidad": 0.7717913133199052
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.407439"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982158541679382,
+            "bbox": {
+              "x1": 142.9990234375,
+              "y1": 191.29498291015625,
+              "x2": 211.00714111328125,
+              "y2": 286.72406005859375,
+              "centro_x": 177.00308227539062,
+              "centro_y": 239.009521484375,
+              "ancho": 68.00811767578125,
+              "alto": 95.4290771484375,
+              "area": 6489.951908402145,
+              "relacion_aspecto": 0.712656139071704
+            },
+            "metricas": {
+              "diametro_equivalente": 90.90249398782768,
+              "perimetro": 326.8743896484375,
+              "circularidad": 0.763289963846382
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.407460"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998054027557373,
+            "bbox": {
+              "x1": 134.7519989013672,
+              "y1": 397.7200927734375,
+              "x2": 211.27027893066406,
+              "y2": 478.11572265625,
+              "centro_x": 173.01113891601562,
+              "centro_y": 437.91790771484375,
+              "ancho": 76.51828002929688,
+              "alto": 80.3956298828125,
+              "area": 6151.735320504755,
+              "relacion_aspecto": 0.9517716341153445
+            },
+            "metricas": {
+              "diametro_equivalente": 88.50216200077088,
+              "perimetro": 313.82781982421875,
+              "circularidad": 0.7849186100006517
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.407474"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9968691468238831,
+            "bbox": {
+              "x1": 365.66949462890625,
+              "y1": 300.6710205078125,
+              "x2": 439.3988037109375,
+              "y2": 379.807861328125,
+              "centro_x": 402.5341491699219,
+              "centro_y": 340.23944091796875,
+              "ancho": 73.72930908203125,
+              "alto": 79.1368408203125,
+              "area": 5834.704596616328,
+              "relacion_aspecto": 0.9316685922482103
+            },
+            "metricas": {
+              "diametro_equivalente": 86.19151132367928,
+              "perimetro": 305.7322998046875,
+              "circularidad": 0.7844153628708649
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.407486"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9962140917778015,
+            "bbox": {
+              "x1": 454.05072021484375,
+              "y1": 442.577880859375,
+              "x2": 532.3344116210938,
+              "y2": 523.3143310546875,
+              "centro_x": 493.19256591796875,
+              "centro_y": 482.94610595703125,
+              "ancho": 78.28369140625,
+              "alto": 80.7364501953125,
+              "area": 6320.347352325916,
+              "relacion_aspecto": 0.9696201804373497
+            },
+            "metricas": {
+              "diametro_equivalente": 89.70683466405188,
+              "perimetro": 318.040283203125,
+              "circularidad": 0.7852113124557781
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.407498"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 5,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 5
+          },
+          "densidad": 1.220703125e-05,
+          "cobertura": 7.781690680119027,
+          "area_total": 31873.805025767535,
+          "confianza": {
+            "promedio": 0.9976943254470825,
+            "std": 0.0010297263836079394,
+            "min": 0.9962140917778015,
+            "max": 0.9991185069084167,
+            "mediana": 0.998054027557373,
+            "histograma": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 6374.761005153507,
+            "area_std": 412.51988131274567,
+            "area_min": 5834.704596616328,
+            "area_max": 7077.065847918391,
+            "diametro_promedio": 90.04564724615824,
+            "diametro_std": 2.8946868600170124,
+            "histograma_areas": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.2,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 5,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9976943254470825,
+                "std": 0.0010297263836079394,
+                "min": 0.9962140917778015,
+                "max": 0.9991185069084167,
+                "mediana": 0.998054027557373
+              },
+              "tamano": {
+                "area_promedio": 6374.761005153507,
+                "area_std": 412.51988131274567,
+                "area_min": 5834.704596616328,
+                "area_max": 7077.065847918391,
+                "diametro_promedio": 90.04564724615824,
+                "diametro_std": 2.8946868600170124
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "5 células detectadas, 7.78% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:48.408215",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM2.png",
+      "nombre": "T_chuiiM2.png",
+      "detecciones": 8,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 8,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9986945986747742,
+            "bbox": {
+              "x1": 252.7871551513672,
+              "y1": 440.54840087890625,
+              "x2": 322.66961669921875,
+              "y2": 533.1051635742188,
+              "centro_x": 287.72838592529297,
+              "centro_y": 486.8267822265625,
+              "ancho": 69.88246154785156,
+              "alto": 92.5567626953125,
+              "area": 6468.094410048798,
+              "relacion_aspecto": 0.7550227505028191
+            },
+            "metricas": {
+              "diametro_equivalente": 90.74928970495903,
+              "perimetro": 324.8784484863281,
+              "circularidad": 0.7700951876978638
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779513"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982675313949585,
+            "bbox": {
+              "x1": 348.7008056640625,
+              "y1": 318.3365478515625,
+              "x2": 428.0941162109375,
+              "y2": 405.21630859375,
+              "centro_x": 388.3974609375,
+              "centro_y": 361.77642822265625,
+              "ancho": 79.393310546875,
+              "alto": 86.8797607421875,
+              "area": 6897.671824842691,
+              "relacion_aspecto": 0.9138297558446522
+            },
+            "metricas": {
+              "diametro_equivalente": 93.71439875491528,
+              "perimetro": 332.546142578125,
+              "circularidad": 0.7838059622847714
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779541"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982448816299438,
+            "bbox": {
+              "x1": 188.28005981445312,
+              "y1": 137.5331268310547,
+              "x2": 263.31671142578125,
+              "y2": 227.0386505126953,
+              "centro_x": 225.7983856201172,
+              "centro_y": 182.285888671875,
+              "ancho": 75.03665161132812,
+              "alto": 89.50552368164062,
+              "area": 6716.194797788747,
+              "relacion_aspecto": 0.8383466016938086
+            },
+            "metricas": {
+              "diametro_equivalente": 92.47337350118255,
+              "perimetro": 329.0843505859375,
+              "circularidad": 0.7793251426354058
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779567"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998140811920166,
+            "bbox": {
+              "x1": 42.29082489013672,
+              "y1": 249.0631103515625,
+              "x2": 122.3775863647461,
+              "y2": 333.1943359375,
+              "centro_x": 82.3342056274414,
+              "centro_y": 291.12872314453125,
+              "ancho": 80.08676147460938,
+              "alto": 84.1312255859375,
+              "area": 6737.79739606753,
+              "relacion_aspecto": 0.9519267182528225
+            },
+            "metricas": {
+              "diametro_equivalente": 92.62197411568589,
+              "perimetro": 328.43597412109375,
+              "circularidad": 0.7849217648762254
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779579"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9976342916488647,
+            "bbox": {
+              "x1": 124.66409301757812,
+              "y1": 391.814208984375,
+              "x2": 201.65460205078125,
+              "y2": 476.006591796875,
+              "centro_x": 163.1593475341797,
+              "centro_y": 433.910400390625,
+              "ancho": 76.99050903320312,
+              "alto": 84.1923828125,
+              "area": 6482.014409452677,
+              "relacion_aspecto": 0.9144593187802303
+            },
+            "metricas": {
+              "diametro_equivalente": 90.84688809011728,
+              "perimetro": 322.36578369140625,
+              "circularidad": 0.7838301744181635
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779592"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9974244832992554,
+            "bbox": {
+              "x1": 367.877685546875,
+              "y1": 156.359130859375,
+              "x2": 444.8704833984375,
+              "y2": 240.28973388671875,
+              "centro_x": 406.37408447265625,
+              "centro_y": 198.32443237304688,
+              "ancho": 76.9927978515625,
+              "alto": 83.93060302734375,
+              "area": 6462.051952444017,
+              "relacion_aspecto": 0.9173387903156017
+            },
+            "metricas": {
+              "diametro_equivalente": 90.70689106118007,
+              "perimetro": 321.8468017578125,
+              "circularidad": 0.7839383556067263
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779604"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9973711967468262,
+            "bbox": {
+              "x1": 496.7955322265625,
+              "y1": 265.88018798828125,
+              "x2": 583.322998046875,
+              "y2": 337.63165283203125,
+              "centro_x": 540.0592651367188,
+              "centro_y": 301.75592041015625,
+              "ancho": 86.5274658203125,
+              "alto": 71.75146484375,
+              "area": 6208.472421824932,
+              "relacion_aspecto": 1.205933091522794
+            },
+            "metricas": {
+              "diametro_equivalente": 88.9093504636334,
+              "perimetro": 316.557861328125,
+              "circularidad": 0.7785534150019413
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779616"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9971377849578857,
+            "bbox": {
+              "x1": 454.32159423828125,
+              "y1": 438.3707275390625,
+              "x2": 537.064697265625,
+              "y2": 518.783935546875,
+              "centro_x": 495.6931457519531,
+              "centro_y": 478.57733154296875,
+              "ancho": 82.74310302734375,
+              "alto": 80.4132080078125,
+              "area": 6653.638354949653,
+              "relacion_aspecto": 1.028974033958512
+            },
+            "metricas": {
+              "diametro_equivalente": 92.04170505748203,
+              "perimetro": 326.3126220703125,
+              "circularidad": 0.7852380031125459
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:48.779628"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 8,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 8
+          },
+          "densidad": 1.953125e-05,
+          "cobertura": 12.848128800639417,
+          "area_total": 52625.935567419045,
+          "confianza": {
+            "promedio": 0.9978644475340843,
+            "std": 0.0005112007908690117,
+            "min": 0.9971377849578857,
+            "max": 0.9986945986747742,
+            "mediana": 0.9978875517845154,
+            "histograma": [
+              1,
+              2,
+              0,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 6578.241945927381,
+            "area_std": 201.19357315162404,
+            "area_min": 6208.472421824932,
+            "area_max": 6897.671824842691,
+            "diametro_promedio": 91.50798384364444,
+            "diametro_std": 1.4023812825465145,
+            "histograma_areas": [
+              1,
+              0,
+              0,
+              3,
+              0,
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.125,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 8,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9978644475340843,
+                "std": 0.0005112007908690117,
+                "min": 0.9971377849578857,
+                "max": 0.9986945986747742,
+                "mediana": 0.9978875517845154
+              },
+              "tamano": {
+                "area_promedio": 6578.241945927381,
+                "area_std": 201.19357315162404,
+                "area_min": 6208.472421824932,
+                "area_max": 6897.671824842691,
+                "diametro_promedio": 91.50798384364444,
+                "diametro_std": 1.4023812825465145
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "8 células detectadas, 12.85% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:48.780547",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM3.png",
+      "nombre": "T_chuiiM3.png",
+      "detecciones": 8,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 1536,
+          "alto": 1024,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 8,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9985867738723755,
+            "bbox": {
+              "x1": 933.875732421875,
+              "y1": 659.9923095703125,
+              "x2": 1130.2286376953125,
+              "y2": 759.7454223632812,
+              "centro_x": 1032.0521850585938,
+              "centro_y": 709.8688659667969,
+              "ancho": 196.3529052734375,
+              "alto": 99.75311279296875,
+              "area": 19586.81350696832,
+              "relacion_aspecto": 1.9683887527495556
+            },
+            "metricas": {
+              "diametro_equivalente": 157.9199338665796,
+              "perimetro": 592.2120361328125,
+              "circularidad": 0.7018094193041787
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073142"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983707070350647,
+            "bbox": {
+              "x1": 685.0413818359375,
+              "y1": 501.6498107910156,
+              "x2": 875.9863891601562,
+              "y2": 606.479248046875,
+              "centro_x": 780.5138854980469,
+              "centro_y": 554.0645294189453,
+              "ancho": 190.94500732421875,
+              "alto": 104.82943725585938,
+              "area": 20016.6576646138,
+              "relacion_aspecto": 1.8214827086992305
+            },
+            "metricas": {
+              "diametro_equivalente": 159.64335279620155,
+              "perimetro": 591.5488891601562,
+              "circularidad": 0.718819978928597
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073169"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983488321304321,
+            "bbox": {
+              "x1": 1022.599853515625,
+              "y1": 436.52789306640625,
+              "x2": 1215.89208984375,
+              "y2": 534.4593505859375,
+              "centro_x": 1119.2459716796875,
+              "centro_y": 485.4936218261719,
+              "ancho": 193.292236328125,
+              "alto": 97.93145751953125,
+              "area": 18929.39043082297,
+              "relacion_aspecto": 1.9737502251467582
+            },
+            "metricas": {
+              "diametro_equivalente": 155.24705618547225,
+              "perimetro": 582.4473876953125,
+              "circularidad": 0.7011857628043526
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073183"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9978492259979248,
+            "bbox": {
+              "x1": 353.5107421875,
+              "y1": 421.9884033203125,
+              "x2": 541.2103881835938,
+              "y2": 519.421142578125,
+              "centro_x": 447.3605651855469,
+              "centro_y": 470.70477294921875,
+              "ancho": 187.69964599609375,
+              "alto": 97.4327392578125,
+              "area": 18288.090667121112,
+              "relacion_aspecto": 1.926453545552383
+            },
+            "metricas": {
+              "diametro_equivalente": 152.5946271501086,
+              "perimetro": 570.2647705078125,
+              "circularidad": 0.7066838144479569
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073196"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9977371692657471,
+            "bbox": {
+              "x1": 363.6069030761719,
+              "y1": 640.3772583007812,
+              "x2": 556.7249145507812,
+              "y2": 747.2111206054688,
+              "centro_x": 460.16590881347656,
+              "centro_y": 693.794189453125,
+              "ancho": 193.11801147460938,
+              "alto": 106.8338623046875,
+              "area": 20631.54304643348,
+              "relacion_aspecto": 1.8076479433444206
+            },
+            "metricas": {
+              "diametro_equivalente": 162.0768227589154,
+              "perimetro": 599.9037475585938,
+              "circularidad": 0.7204078300230103
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073209"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9965541362762451,
+            "bbox": {
+              "x1": 995.6878662109375,
+              "y1": 173.12673950195312,
+              "x2": 1178.296142578125,
+              "y2": 290.6490173339844,
+              "centro_x": 1086.9920043945312,
+              "centro_y": 231.88787841796875,
+              "ancho": 182.6082763671875,
+              "alto": 117.52227783203125,
+              "area": 21460.540589652956,
+              "relacion_aspecto": 1.5538183886137777
+            },
+            "metricas": {
+              "diametro_equivalente": 165.30096469815356,
+              "perimetro": 600.2611083984375,
+              "circularidad": 0.748462610437483
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073223"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9956380724906921,
+            "bbox": {
+              "x1": 670.9397583007812,
+              "y1": 253.90199279785156,
+              "x2": 855.0420532226562,
+              "y2": 375.89111328125,
+              "centro_x": 762.9909057617188,
+              "centro_y": 314.8965530395508,
+              "ancho": 184.102294921875,
+              "alto": 121.98912048339844,
+              "area": 22458.47703649476,
+              "relacion_aspecto": 1.509169786554282
+            },
+            "metricas": {
+              "diametro_equivalente": 169.100624118871,
+              "perimetro": 612.1828308105469,
+              "circularidad": 0.7530570450935039
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073235"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9926329255104065,
+            "bbox": {
+              "x1": 289.7276306152344,
+              "y1": 200.3468017578125,
+              "x2": 476.1999816894531,
+              "y2": 311.17236328125,
+              "centro_x": 382.96380615234375,
+              "centro_y": 255.75958251953125,
+              "ancho": 186.47235107421875,
+              "alto": 110.8255615234375,
+              "area": 20665.903016395867,
+              "relacion_aspecto": 1.6825752877848799
+            },
+            "metricas": {
+              "diametro_equivalente": 162.21172876255557,
+              "perimetro": 594.5958251953125,
+              "circularidad": 0.7345486075224948
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.073247"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 8,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 8
+          },
+          "densidad": 5.086263020833333e-06,
+          "cobertura": 10.302061459764051,
+          "area_total": 162037.41595850326,
+          "confianza": {
+            "promedio": 0.996964730322361,
+            "std": 0.001890623889525997,
+            "min": 0.9926329255104065,
+            "max": 0.9985867738723755,
+            "mediana": 0.9977931976318359,
+            "histograma": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              2,
+              3
+            ]
+          },
+          "tamano": {
+            "area_promedio": 20254.676994812908,
+            "area_std": 1262.3647252116493,
+            "area_min": 18288.090667121112,
+            "area_max": 22458.47703649476,
+            "diametro_promedio": 160.5118887921072,
+            "diametro_std": 4.998927087243041,
+            "histograma_areas": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.125,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 8,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.996964730322361,
+                "std": 0.001890623889525997,
+                "min": 0.9926329255104065,
+                "max": 0.9985867738723755,
+                "mediana": 0.9977931976318359
+              },
+              "tamano": {
+                "area_promedio": 20254.676994812908,
+                "area_std": 1262.3647252116493,
+                "area_min": 18288.090667121112,
+                "area_max": 22458.47703649476,
+                "diametro_promedio": 160.5118887921072,
+                "diametro_std": 4.998927087243041
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "8 células detectadas, 10.30% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:49.073955",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM4.png",
+      "nombre": "T_chuiiM4.png",
+      "detecciones": 10,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 1536,
+          "alto": 1024,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 10,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9988849759101868,
+            "bbox": {
+              "x1": 245.547119140625,
+              "y1": 143.5926971435547,
+              "x2": 433.01043701171875,
+              "y2": 260.127685546875,
+              "centro_x": 339.2787780761719,
+              "centro_y": 201.86019134521484,
+              "ancho": 187.46331787109375,
+              "alto": 116.53498840332031,
+              "area": 21846.03557415586,
+              "relacion_aspecto": 1.608644068528972
+            },
+            "metricas": {
+              "diametro_equivalente": 166.7790046399917,
+              "perimetro": 607.9966125488281,
+              "circularidad": 0.7426431530318807
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344567"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998815655708313,
+            "bbox": {
+              "x1": 1101.8922119140625,
+              "y1": 480.7305908203125,
+              "x2": 1301.4857177734375,
+              "y2": 584.5733032226562,
+              "centro_x": 1201.68896484375,
+              "centro_y": 532.6519470214844,
+              "ancho": 199.593505859375,
+              "alto": 103.84271240234375,
+              "area": 20726.33102633059,
+              "relacion_aspecto": 1.9220752351502535
+            },
+            "metricas": {
+              "diametro_equivalente": 162.44871276804702,
+              "perimetro": 606.8724365234375,
+              "circularidad": 0.7071922108296944
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344592"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9985650181770325,
+            "bbox": {
+              "x1": 184.12277221679688,
+              "y1": 505.0244445800781,
+              "x2": 381.4233093261719,
+              "y2": 603.4541625976562,
+              "centro_x": 282.7730407714844,
+              "centro_y": 554.2393035888672,
+              "ancho": 197.300537109375,
+              "alto": 98.42971801757812,
+              "area": 19420.23623239249,
+              "relacion_aspecto": 2.0044813810615607
+            },
+            "metricas": {
+              "diametro_equivalente": 157.24698006378605,
+              "perimetro": 591.4605102539062,
+              "circularidad": 0.6976102695940595
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344606"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998474657535553,
+            "bbox": {
+              "x1": 1086.6873779296875,
+              "y1": 204.97471618652344,
+              "x2": 1279.2869873046875,
+              "y2": 312.7705993652344,
+              "centro_x": 1182.9871826171875,
+              "centro_y": 258.8726577758789,
+              "ancho": 192.599609375,
+              "alto": 107.79588317871094,
+              "area": 20761.44499245286,
+              "relacion_aspecto": 1.7867065392070307
+            },
+            "metricas": {
+              "diametro_equivalente": 162.5862625507912,
+              "perimetro": 600.7909851074219,
+              "circularidad": 0.7228041313135252
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344619"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9984136819839478,
+            "bbox": {
+              "x1": 392.00762939453125,
+              "y1": 327.11529541015625,
+              "x2": 587.5419921875,
+              "y2": 434.525390625,
+              "centro_x": 489.7748107910156,
+              "centro_y": 380.8203430175781,
+              "ancho": 195.53436279296875,
+              "alto": 107.41009521484375,
+              "area": 21002.364525366575,
+              "relacion_aspecto": 1.8204467876306891
+            },
+            "metricas": {
+              "diametro_equivalente": 163.526881724809,
+              "perimetro": 605.888916015625,
+              "circularidad": 0.7189389956683466
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344631"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983072280883789,
+            "bbox": {
+              "x1": 658.8612670898438,
+              "y1": 168.01451110839844,
+              "x2": 849.6345825195312,
+              "y2": 284.2593688964844,
+              "centro_x": 754.2479248046875,
+              "centro_y": 226.1369400024414,
+              "ancho": 190.7733154296875,
+              "alto": 116.24485778808594,
+              "area": 22176.416921885684,
+              "relacion_aspecto": 1.6411333719162593
+            },
+            "metricas": {
+              "diametro_equivalente": 168.03538611101797,
+              "perimetro": 614.0363464355469,
+              "circularidad": 0.7391168172847963
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344644"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9975583553314209,
+            "bbox": {
+              "x1": 857.12890625,
+              "y1": 635.5425415039062,
+              "x2": 1053.2794189453125,
+              "y2": 750.7504272460938,
+              "centro_x": 955.2041625976562,
+              "centro_y": 693.146484375,
+              "ancho": 196.1505126953125,
+              "alto": 115.2078857421875,
+              "area": 22598.08585487306,
+              "relacion_aspecto": 1.7025788767121255
+            },
+            "metricas": {
+              "diametro_equivalente": 169.62540065021128,
+              "perimetro": 622.716796875,
+              "circularidad": 0.7323190937345436
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344656"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9971132278442383,
+            "bbox": {
+              "x1": 831.4628295898438,
+              "y1": 359.0985412597656,
+              "x2": 1030.14306640625,
+              "y2": 469.6085510253906,
+              "centro_x": 930.8029479980469,
+              "centro_y": 414.3535461425781,
+              "ancho": 198.68023681640625,
+              "alto": 110.510009765625,
+              "area": 21956.154910817742,
+              "relacion_aspecto": 1.7978483328141672
+            },
+            "metricas": {
+              "diametro_equivalente": 167.19881782711352,
+              "perimetro": 618.3804931640625,
+              "circularidad": 0.7215303234265232
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344669"
+          },
+          {
+            "id": 9,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.996591329574585,
+            "bbox": {
+              "x1": 406.2169189453125,
+              "y1": 740.7051391601562,
+              "x2": 610.2594604492188,
+              "y2": 845.6838989257812,
+              "centro_x": 508.2381896972656,
+              "centro_y": 793.1945190429688,
+              "ancho": 204.04254150390625,
+              "alto": 104.978759765625,
+              "area": 21420.132946506143,
+              "relacion_aspecto": 1.9436554781124344
+            },
+            "metricas": {
+              "diametro_equivalente": 165.14527035605997,
+              "perimetro": 618.0426025390625,
+              "circularidad": 0.7046852816455844
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344681"
+          },
+          {
+            "id": 10,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9954364895820618,
+            "bbox": {
+              "x1": 530.51611328125,
+              "y1": 546.4976806640625,
+              "x2": 725.0360107421875,
+              "y2": 661.6004028320312,
+              "centro_x": 627.7760620117188,
+              "centro_y": 604.0490417480469,
+              "ancho": 194.5198974609375,
+              "alto": 115.10272216796875,
+              "area": 22389.76971358806,
+              "relacion_aspecto": 1.6899678287110858
+            },
+            "metricas": {
+              "diametro_equivalente": 168.84176082016558,
+              "perimetro": 619.2452392578125,
+              "circularidad": 0.7337263870332509
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.344704"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 10,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 10
+          },
+          "densidad": 6.357828776041667e-06,
+          "cobertura": 13.624634596403062,
+          "area_total": 214296.97269836906,
+          "confianza": {
+            "promedio": 0.9978160619735718,
+            "std": 0.0010704001456863252,
+            "min": 0.9954364895820618,
+            "max": 0.9988849759101868,
+            "mediana": 0.9983604550361633,
+            "histograma": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              3,
+              3
+            ]
+          },
+          "tamano": {
+            "area_promedio": 21429.697269836906,
+            "area_std": 919.6129644343264,
+            "area_min": 19420.23623239249,
+            "area_max": 22598.08585487306,
+            "diametro_promedio": 165.14344775119932,
+            "diametro_std": 3.5748651032454295,
+            "histograma_areas": [
+              1,
+              0,
+              0,
+              0,
+              3,
+              0,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.1,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 10,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9978160619735718,
+                "std": 0.0010704001456863252,
+                "min": 0.9954364895820618,
+                "max": 0.9988849759101868,
+                "mediana": 0.9983604550361633
+              },
+              "tamano": {
+                "area_promedio": 21429.697269836906,
+                "area_std": 919.6129644343264,
+                "area_min": 19420.23623239249,
+                "area_max": 22598.08585487306,
+                "diametro_promedio": 165.14344775119932,
+                "diametro_std": 3.5748651032454295
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "10 células detectadas, 13.62% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:49.345448",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM1.png",
+      "nombre": "T_chuiiM1.png",
+      "detecciones": 5,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 5,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9991185069084167,
+            "bbox": {
+              "x1": 373.456298828125,
+              "y1": 146.70062255859375,
+              "x2": 469.489990234375,
+              "y2": 220.39419555664062,
+              "centro_x": 421.47314453125,
+              "centro_y": 183.5474090576172,
+              "ancho": 96.03369140625,
+              "alto": 73.69357299804688,
+              "area": 7077.065847918391,
+              "relacion_aspecto": 1.3031488025257671
+            },
+            "metricas": {
+              "diametro_equivalente": 94.92523425446144,
+              "perimetro": 339.45452880859375,
+              "circularidad": 0.7717913133199052
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.719602"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982158541679382,
+            "bbox": {
+              "x1": 142.9990234375,
+              "y1": 191.29498291015625,
+              "x2": 211.00714111328125,
+              "y2": 286.72406005859375,
+              "centro_x": 177.00308227539062,
+              "centro_y": 239.009521484375,
+              "ancho": 68.00811767578125,
+              "alto": 95.4290771484375,
+              "area": 6489.951908402145,
+              "relacion_aspecto": 0.712656139071704
+            },
+            "metricas": {
+              "diametro_equivalente": 90.90249398782768,
+              "perimetro": 326.8743896484375,
+              "circularidad": 0.763289963846382
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.719627"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998054027557373,
+            "bbox": {
+              "x1": 134.7519989013672,
+              "y1": 397.7200927734375,
+              "x2": 211.27027893066406,
+              "y2": 478.11572265625,
+              "centro_x": 173.01113891601562,
+              "centro_y": 437.91790771484375,
+              "ancho": 76.51828002929688,
+              "alto": 80.3956298828125,
+              "area": 6151.735320504755,
+              "relacion_aspecto": 0.9517716341153445
+            },
+            "metricas": {
+              "diametro_equivalente": 88.50216200077088,
+              "perimetro": 313.82781982421875,
+              "circularidad": 0.7849186100006517
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.719641"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9968691468238831,
+            "bbox": {
+              "x1": 365.66949462890625,
+              "y1": 300.6710205078125,
+              "x2": 439.3988037109375,
+              "y2": 379.807861328125,
+              "centro_x": 402.5341491699219,
+              "centro_y": 340.23944091796875,
+              "ancho": 73.72930908203125,
+              "alto": 79.1368408203125,
+              "area": 5834.704596616328,
+              "relacion_aspecto": 0.9316685922482103
+            },
+            "metricas": {
+              "diametro_equivalente": 86.19151132367928,
+              "perimetro": 305.7322998046875,
+              "circularidad": 0.7844153628708649
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.719654"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9962140917778015,
+            "bbox": {
+              "x1": 454.05072021484375,
+              "y1": 442.577880859375,
+              "x2": 532.3344116210938,
+              "y2": 523.3143310546875,
+              "centro_x": 493.19256591796875,
+              "centro_y": 482.94610595703125,
+              "ancho": 78.28369140625,
+              "alto": 80.7364501953125,
+              "area": 6320.347352325916,
+              "relacion_aspecto": 0.9696201804373497
+            },
+            "metricas": {
+              "diametro_equivalente": 89.70683466405188,
+              "perimetro": 318.040283203125,
+              "circularidad": 0.7852113124557781
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:49.719665"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 5,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 5
+          },
+          "densidad": 1.220703125e-05,
+          "cobertura": 7.781690680119027,
+          "area_total": 31873.805025767535,
+          "confianza": {
+            "promedio": 0.9976943254470825,
+            "std": 0.0010297263836079394,
+            "min": 0.9962140917778015,
+            "max": 0.9991185069084167,
+            "mediana": 0.998054027557373,
+            "histograma": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 6374.761005153507,
+            "area_std": 412.51988131274567,
+            "area_min": 5834.704596616328,
+            "area_max": 7077.065847918391,
+            "diametro_promedio": 90.04564724615824,
+            "diametro_std": 2.8946868600170124,
+            "histograma_areas": [
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.2,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 5,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9976943254470825,
+                "std": 0.0010297263836079394,
+                "min": 0.9962140917778015,
+                "max": 0.9991185069084167,
+                "mediana": 0.998054027557373
+              },
+              "tamano": {
+                "area_promedio": 6374.761005153507,
+                "area_std": 412.51988131274567,
+                "area_min": 5834.704596616328,
+                "area_max": 7077.065847918391,
+                "diametro_promedio": 90.04564724615824,
+                "diametro_std": 2.8946868600170124
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "5 células detectadas, 7.78% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:49.720496",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM2.png",
+      "nombre": "T_chuiiM2.png",
+      "detecciones": 8,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 640,
+          "alto": 640,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 8,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9986945986747742,
+            "bbox": {
+              "x1": 252.7871551513672,
+              "y1": 440.54840087890625,
+              "x2": 322.66961669921875,
+              "y2": 533.1051635742188,
+              "centro_x": 287.72838592529297,
+              "centro_y": 486.8267822265625,
+              "ancho": 69.88246154785156,
+              "alto": 92.5567626953125,
+              "area": 6468.094410048798,
+              "relacion_aspecto": 0.7550227505028191
+            },
+            "metricas": {
+              "diametro_equivalente": 90.74928970495903,
+              "perimetro": 324.8784484863281,
+              "circularidad": 0.7700951876978638
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089628"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982675313949585,
+            "bbox": {
+              "x1": 348.7008056640625,
+              "y1": 318.3365478515625,
+              "x2": 428.0941162109375,
+              "y2": 405.21630859375,
+              "centro_x": 388.3974609375,
+              "centro_y": 361.77642822265625,
+              "ancho": 79.393310546875,
+              "alto": 86.8797607421875,
+              "area": 6897.671824842691,
+              "relacion_aspecto": 0.9138297558446522
+            },
+            "metricas": {
+              "diametro_equivalente": 93.71439875491528,
+              "perimetro": 332.546142578125,
+              "circularidad": 0.7838059622847714
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089649"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9982448816299438,
+            "bbox": {
+              "x1": 188.28005981445312,
+              "y1": 137.5331268310547,
+              "x2": 263.31671142578125,
+              "y2": 227.0386505126953,
+              "centro_x": 225.7983856201172,
+              "centro_y": 182.285888671875,
+              "ancho": 75.03665161132812,
+              "alto": 89.50552368164062,
+              "area": 6716.194797788747,
+              "relacion_aspecto": 0.8383466016938086
+            },
+            "metricas": {
+              "diametro_equivalente": 92.47337350118255,
+              "perimetro": 329.0843505859375,
+              "circularidad": 0.7793251426354058
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089663"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998140811920166,
+            "bbox": {
+              "x1": 42.29082489013672,
+              "y1": 249.0631103515625,
+              "x2": 122.3775863647461,
+              "y2": 333.1943359375,
+              "centro_x": 82.3342056274414,
+              "centro_y": 291.12872314453125,
+              "ancho": 80.08676147460938,
+              "alto": 84.1312255859375,
+              "area": 6737.79739606753,
+              "relacion_aspecto": 0.9519267182528225
+            },
+            "metricas": {
+              "diametro_equivalente": 92.62197411568589,
+              "perimetro": 328.43597412109375,
+              "circularidad": 0.7849217648762254
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089675"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9976342916488647,
+            "bbox": {
+              "x1": 124.66409301757812,
+              "y1": 391.814208984375,
+              "x2": 201.65460205078125,
+              "y2": 476.006591796875,
+              "centro_x": 163.1593475341797,
+              "centro_y": 433.910400390625,
+              "ancho": 76.99050903320312,
+              "alto": 84.1923828125,
+              "area": 6482.014409452677,
+              "relacion_aspecto": 0.9144593187802303
+            },
+            "metricas": {
+              "diametro_equivalente": 90.84688809011728,
+              "perimetro": 322.36578369140625,
+              "circularidad": 0.7838301744181635
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089687"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9974244832992554,
+            "bbox": {
+              "x1": 367.877685546875,
+              "y1": 156.359130859375,
+              "x2": 444.8704833984375,
+              "y2": 240.28973388671875,
+              "centro_x": 406.37408447265625,
+              "centro_y": 198.32443237304688,
+              "ancho": 76.9927978515625,
+              "alto": 83.93060302734375,
+              "area": 6462.051952444017,
+              "relacion_aspecto": 0.9173387903156017
+            },
+            "metricas": {
+              "diametro_equivalente": 90.70689106118007,
+              "perimetro": 321.8468017578125,
+              "circularidad": 0.7839383556067263
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089699"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9973711967468262,
+            "bbox": {
+              "x1": 496.7955322265625,
+              "y1": 265.88018798828125,
+              "x2": 583.322998046875,
+              "y2": 337.63165283203125,
+              "centro_x": 540.0592651367188,
+              "centro_y": 301.75592041015625,
+              "ancho": 86.5274658203125,
+              "alto": 71.75146484375,
+              "area": 6208.472421824932,
+              "relacion_aspecto": 1.205933091522794
+            },
+            "metricas": {
+              "diametro_equivalente": 88.9093504636334,
+              "perimetro": 316.557861328125,
+              "circularidad": 0.7785534150019413
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089712"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9971377849578857,
+            "bbox": {
+              "x1": 454.32159423828125,
+              "y1": 438.3707275390625,
+              "x2": 537.064697265625,
+              "y2": 518.783935546875,
+              "centro_x": 495.6931457519531,
+              "centro_y": 478.57733154296875,
+              "ancho": 82.74310302734375,
+              "alto": 80.4132080078125,
+              "area": 6653.638354949653,
+              "relacion_aspecto": 1.028974033958512
+            },
+            "metricas": {
+              "diametro_equivalente": 92.04170505748203,
+              "perimetro": 326.3126220703125,
+              "circularidad": 0.7852380031125459
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.089727"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 8,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 8
+          },
+          "densidad": 1.953125e-05,
+          "cobertura": 12.848128800639417,
+          "area_total": 52625.935567419045,
+          "confianza": {
+            "promedio": 0.9978644475340843,
+            "std": 0.0005112007908690117,
+            "min": 0.9971377849578857,
+            "max": 0.9986945986747742,
+            "mediana": 0.9978875517845154,
+            "histograma": [
+              1,
+              2,
+              0,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          "tamano": {
+            "area_promedio": 6578.241945927381,
+            "area_std": 201.19357315162404,
+            "area_min": 6208.472421824932,
+            "area_max": 6897.671824842691,
+            "diametro_promedio": 91.50798384364444,
+            "diametro_std": 1.4023812825465145,
+            "histograma_areas": [
+              1,
+              0,
+              0,
+              3,
+              0,
+              0,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.125,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 8,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9978644475340843,
+                "std": 0.0005112007908690117,
+                "min": 0.9971377849578857,
+                "max": 0.9986945986747742,
+                "mediana": 0.9978875517845154
+              },
+              "tamano": {
+                "area_promedio": 6578.241945927381,
+                "area_std": 201.19357315162404,
+                "area_min": 6208.472421824932,
+                "area_max": 6897.671824842691,
+                "diametro_promedio": 91.50798384364444,
+                "diametro_std": 1.4023812825465145
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "8 células detectadas, 12.85% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:50.090463",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM3.png",
+      "nombre": "T_chuiiM3.png",
+      "detecciones": 8,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 1536,
+          "alto": 1024,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 8,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9985867738723755,
+            "bbox": {
+              "x1": 933.875732421875,
+              "y1": 659.9923095703125,
+              "x2": 1130.2286376953125,
+              "y2": 759.7454223632812,
+              "centro_x": 1032.0521850585938,
+              "centro_y": 709.8688659667969,
+              "ancho": 196.3529052734375,
+              "alto": 99.75311279296875,
+              "area": 19586.81350696832,
+              "relacion_aspecto": 1.9683887527495556
+            },
+            "metricas": {
+              "diametro_equivalente": 157.9199338665796,
+              "perimetro": 592.2120361328125,
+              "circularidad": 0.7018094193041787
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356053"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983707070350647,
+            "bbox": {
+              "x1": 685.0413818359375,
+              "y1": 501.6498107910156,
+              "x2": 875.9863891601562,
+              "y2": 606.479248046875,
+              "centro_x": 780.5138854980469,
+              "centro_y": 554.0645294189453,
+              "ancho": 190.94500732421875,
+              "alto": 104.82943725585938,
+              "area": 20016.6576646138,
+              "relacion_aspecto": 1.8214827086992305
+            },
+            "metricas": {
+              "diametro_equivalente": 159.64335279620155,
+              "perimetro": 591.5488891601562,
+              "circularidad": 0.718819978928597
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356089"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983488321304321,
+            "bbox": {
+              "x1": 1022.599853515625,
+              "y1": 436.52789306640625,
+              "x2": 1215.89208984375,
+              "y2": 534.4593505859375,
+              "centro_x": 1119.2459716796875,
+              "centro_y": 485.4936218261719,
+              "ancho": 193.292236328125,
+              "alto": 97.93145751953125,
+              "area": 18929.39043082297,
+              "relacion_aspecto": 1.9737502251467582
+            },
+            "metricas": {
+              "diametro_equivalente": 155.24705618547225,
+              "perimetro": 582.4473876953125,
+              "circularidad": 0.7011857628043526
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356104"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9978492259979248,
+            "bbox": {
+              "x1": 353.5107421875,
+              "y1": 421.9884033203125,
+              "x2": 541.2103881835938,
+              "y2": 519.421142578125,
+              "centro_x": 447.3605651855469,
+              "centro_y": 470.70477294921875,
+              "ancho": 187.69964599609375,
+              "alto": 97.4327392578125,
+              "area": 18288.090667121112,
+              "relacion_aspecto": 1.926453545552383
+            },
+            "metricas": {
+              "diametro_equivalente": 152.5946271501086,
+              "perimetro": 570.2647705078125,
+              "circularidad": 0.7066838144479569
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356116"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9977371692657471,
+            "bbox": {
+              "x1": 363.6069030761719,
+              "y1": 640.3772583007812,
+              "x2": 556.7249145507812,
+              "y2": 747.2111206054688,
+              "centro_x": 460.16590881347656,
+              "centro_y": 693.794189453125,
+              "ancho": 193.11801147460938,
+              "alto": 106.8338623046875,
+              "area": 20631.54304643348,
+              "relacion_aspecto": 1.8076479433444206
+            },
+            "metricas": {
+              "diametro_equivalente": 162.0768227589154,
+              "perimetro": 599.9037475585938,
+              "circularidad": 0.7204078300230103
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356129"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9965541362762451,
+            "bbox": {
+              "x1": 995.6878662109375,
+              "y1": 173.12673950195312,
+              "x2": 1178.296142578125,
+              "y2": 290.6490173339844,
+              "centro_x": 1086.9920043945312,
+              "centro_y": 231.88787841796875,
+              "ancho": 182.6082763671875,
+              "alto": 117.52227783203125,
+              "area": 21460.540589652956,
+              "relacion_aspecto": 1.5538183886137777
+            },
+            "metricas": {
+              "diametro_equivalente": 165.30096469815356,
+              "perimetro": 600.2611083984375,
+              "circularidad": 0.748462610437483
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356141"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9956380724906921,
+            "bbox": {
+              "x1": 670.9397583007812,
+              "y1": 253.90199279785156,
+              "x2": 855.0420532226562,
+              "y2": 375.89111328125,
+              "centro_x": 762.9909057617188,
+              "centro_y": 314.8965530395508,
+              "ancho": 184.102294921875,
+              "alto": 121.98912048339844,
+              "area": 22458.47703649476,
+              "relacion_aspecto": 1.509169786554282
+            },
+            "metricas": {
+              "diametro_equivalente": 169.100624118871,
+              "perimetro": 612.1828308105469,
+              "circularidad": 0.7530570450935039
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356159"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9926329255104065,
+            "bbox": {
+              "x1": 289.7276306152344,
+              "y1": 200.3468017578125,
+              "x2": 476.1999816894531,
+              "y2": 311.17236328125,
+              "centro_x": 382.96380615234375,
+              "centro_y": 255.75958251953125,
+              "ancho": 186.47235107421875,
+              "alto": 110.8255615234375,
+              "area": 20665.903016395867,
+              "relacion_aspecto": 1.6825752877848799
+            },
+            "metricas": {
+              "diametro_equivalente": 162.21172876255557,
+              "perimetro": 594.5958251953125,
+              "circularidad": 0.7345486075224948
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.356171"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 8,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 8
+          },
+          "densidad": 5.086263020833333e-06,
+          "cobertura": 10.302061459764051,
+          "area_total": 162037.41595850326,
+          "confianza": {
+            "promedio": 0.996964730322361,
+            "std": 0.001890623889525997,
+            "min": 0.9926329255104065,
+            "max": 0.9985867738723755,
+            "mediana": 0.9977931976318359,
+            "histograma": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              2,
+              3
+            ]
+          },
+          "tamano": {
+            "area_promedio": 20254.676994812908,
+            "area_std": 1262.3647252116493,
+            "area_min": 18288.090667121112,
+            "area_max": 22458.47703649476,
+            "diametro_promedio": 160.5118887921072,
+            "diametro_std": 4.998927087243041,
+            "histograma_areas": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.125,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 8,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.996964730322361,
+                "std": 0.001890623889525997,
+                "min": 0.9926329255104065,
+                "max": 0.9985867738723755,
+                "mediana": 0.9977931976318359
+              },
+              "tamano": {
+                "area_promedio": 20254.676994812908,
+                "area_std": 1262.3647252116493,
+                "area_min": 18288.090667121112,
+                "area_max": 22458.47703649476,
+                "diametro_promedio": 160.5118887921072,
+                "diametro_std": 4.998927087243041
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "8 células detectadas, 10.30% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:50.356859",
+        "version_detector": "1.0"
+      }
+    },
+    {
+      "ruta": "C:\\Users\\JoseMorillo\\Downloads\\Imagenes Generadas T_chuii\\dataset_tch\\images\\test\\T_chuiiM4.png",
+      "nombre": "T_chuiiM4.png",
+      "detecciones": 10,
+      "resultados": {
+        "exito": true,
+        "imagen_dimensiones": {
+          "ancho": 1536,
+          "alto": 1024,
+          "canales": 3,
+          "tipo": "uint8"
+        },
+        "total_detecciones": 10,
+        "detalles": [
+          {
+            "id": 1,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9988849759101868,
+            "bbox": {
+              "x1": 245.547119140625,
+              "y1": 143.5926971435547,
+              "x2": 433.01043701171875,
+              "y2": 260.127685546875,
+              "centro_x": 339.2787780761719,
+              "centro_y": 201.86019134521484,
+              "ancho": 187.46331787109375,
+              "alto": 116.53498840332031,
+              "area": 21846.03557415586,
+              "relacion_aspecto": 1.608644068528972
+            },
+            "metricas": {
+              "diametro_equivalente": 166.7790046399917,
+              "perimetro": 607.9966125488281,
+              "circularidad": 0.7426431530318807
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631005"
+          },
+          {
+            "id": 2,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998815655708313,
+            "bbox": {
+              "x1": 1101.8922119140625,
+              "y1": 480.7305908203125,
+              "x2": 1301.4857177734375,
+              "y2": 584.5733032226562,
+              "centro_x": 1201.68896484375,
+              "centro_y": 532.6519470214844,
+              "ancho": 199.593505859375,
+              "alto": 103.84271240234375,
+              "area": 20726.33102633059,
+              "relacion_aspecto": 1.9220752351502535
+            },
+            "metricas": {
+              "diametro_equivalente": 162.44871276804702,
+              "perimetro": 606.8724365234375,
+              "circularidad": 0.7071922108296944
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631031"
+          },
+          {
+            "id": 3,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9985650181770325,
+            "bbox": {
+              "x1": 184.12277221679688,
+              "y1": 505.0244445800781,
+              "x2": 381.4233093261719,
+              "y2": 603.4541625976562,
+              "centro_x": 282.7730407714844,
+              "centro_y": 554.2393035888672,
+              "ancho": 197.300537109375,
+              "alto": 98.42971801757812,
+              "area": 19420.23623239249,
+              "relacion_aspecto": 2.0044813810615607
+            },
+            "metricas": {
+              "diametro_equivalente": 157.24698006378605,
+              "perimetro": 591.4605102539062,
+              "circularidad": 0.6976102695940595
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631045"
+          },
+          {
+            "id": 4,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.998474657535553,
+            "bbox": {
+              "x1": 1086.6873779296875,
+              "y1": 204.97471618652344,
+              "x2": 1279.2869873046875,
+              "y2": 312.7705993652344,
+              "centro_x": 1182.9871826171875,
+              "centro_y": 258.8726577758789,
+              "ancho": 192.599609375,
+              "alto": 107.79588317871094,
+              "area": 20761.44499245286,
+              "relacion_aspecto": 1.7867065392070307
+            },
+            "metricas": {
+              "diametro_equivalente": 162.5862625507912,
+              "perimetro": 600.7909851074219,
+              "circularidad": 0.7228041313135252
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631057"
+          },
+          {
+            "id": 5,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9984136819839478,
+            "bbox": {
+              "x1": 392.00762939453125,
+              "y1": 327.11529541015625,
+              "x2": 587.5419921875,
+              "y2": 434.525390625,
+              "centro_x": 489.7748107910156,
+              "centro_y": 380.8203430175781,
+              "ancho": 195.53436279296875,
+              "alto": 107.41009521484375,
+              "area": 21002.364525366575,
+              "relacion_aspecto": 1.8204467876306891
+            },
+            "metricas": {
+              "diametro_equivalente": 163.526881724809,
+              "perimetro": 605.888916015625,
+              "circularidad": 0.7189389956683466
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631070"
+          },
+          {
+            "id": 6,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9983072280883789,
+            "bbox": {
+              "x1": 658.8612670898438,
+              "y1": 168.01451110839844,
+              "x2": 849.6345825195312,
+              "y2": 284.2593688964844,
+              "centro_x": 754.2479248046875,
+              "centro_y": 226.1369400024414,
+              "ancho": 190.7733154296875,
+              "alto": 116.24485778808594,
+              "area": 22176.416921885684,
+              "relacion_aspecto": 1.6411333719162593
+            },
+            "metricas": {
+              "diametro_equivalente": 168.03538611101797,
+              "perimetro": 614.0363464355469,
+              "circularidad": 0.7391168172847963
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631095"
+          },
+          {
+            "id": 7,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9975583553314209,
+            "bbox": {
+              "x1": 857.12890625,
+              "y1": 635.5425415039062,
+              "x2": 1053.2794189453125,
+              "y2": 750.7504272460938,
+              "centro_x": 955.2041625976562,
+              "centro_y": 693.146484375,
+              "ancho": 196.1505126953125,
+              "alto": 115.2078857421875,
+              "area": 22598.08585487306,
+              "relacion_aspecto": 1.7025788767121255
+            },
+            "metricas": {
+              "diametro_equivalente": 169.62540065021128,
+              "perimetro": 622.716796875,
+              "circularidad": 0.7323190937345436
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631108"
+          },
+          {
+            "id": 8,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9971132278442383,
+            "bbox": {
+              "x1": 831.4628295898438,
+              "y1": 359.0985412597656,
+              "x2": 1030.14306640625,
+              "y2": 469.6085510253906,
+              "centro_x": 930.8029479980469,
+              "centro_y": 414.3535461425781,
+              "ancho": 198.68023681640625,
+              "alto": 110.510009765625,
+              "area": 21956.154910817742,
+              "relacion_aspecto": 1.7978483328141672
+            },
+            "metricas": {
+              "diametro_equivalente": 167.19881782711352,
+              "perimetro": 618.3804931640625,
+              "circularidad": 0.7215303234265232
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631120"
+          },
+          {
+            "id": 9,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.996591329574585,
+            "bbox": {
+              "x1": 406.2169189453125,
+              "y1": 740.7051391601562,
+              "x2": 610.2594604492188,
+              "y2": 845.6838989257812,
+              "centro_x": 508.2381896972656,
+              "centro_y": 793.1945190429688,
+              "ancho": 204.04254150390625,
+              "alto": 104.978759765625,
+              "area": 21420.132946506143,
+              "relacion_aspecto": 1.9436554781124344
+            },
+            "metricas": {
+              "diametro_equivalente": 165.14527035605997,
+              "perimetro": 618.0426025390625,
+              "circularidad": 0.7046852816455844
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631131"
+          },
+          {
+            "id": 10,
+            "clase": "Tetraselmis_chuii",
+            "clase_id": 0,
+            "confianza": 0.9954364895820618,
+            "bbox": {
+              "x1": 530.51611328125,
+              "y1": 546.4976806640625,
+              "x2": 725.0360107421875,
+              "y2": 661.6004028320312,
+              "centro_x": 627.7760620117188,
+              "centro_y": 604.0490417480469,
+              "ancho": 194.5198974609375,
+              "alto": 115.10272216796875,
+              "area": 22389.76971358806,
+              "relacion_aspecto": 1.6899678287110858
+            },
+            "metricas": {
+              "diametro_equivalente": 168.84176082016558,
+              "perimetro": 619.2452392578125,
+              "circularidad": 0.7337263870332509
+            },
+            "estado": "valido",
+            "timestamp": "2026-01-11T19:23:50.631143"
+          }
+        ],
+        "estadisticas": {
+          "conteo_total": 10,
+          "conteo_por_clase": {
+            "Tetraselmis_chuii": 10
+          },
+          "densidad": 6.357828776041667e-06,
+          "cobertura": 13.624634596403062,
+          "area_total": 214296.97269836906,
+          "confianza": {
+            "promedio": 0.9978160619735718,
+            "std": 0.0010704001456863252,
+            "min": 0.9954364895820618,
+            "max": 0.9988849759101868,
+            "mediana": 0.9983604550361633,
+            "histograma": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              3,
+              3
+            ]
+          },
+          "tamano": {
+            "area_promedio": 21429.697269836906,
+            "area_std": 919.6129644343264,
+            "area_min": 19420.23623239249,
+            "area_max": 22598.08585487306,
+            "diametro_promedio": 165.14344775119932,
+            "diametro_std": 3.5748651032454295,
+            "histograma_areas": [
+              1,
+              0,
+              0,
+              0,
+              3,
+              0,
+              1,
+              2,
+              1,
+              2
+            ]
+          },
+          "distribucion": {
+            "clase_mayoritaria": "Tetraselmis_chuii",
+            "clase_menoritaria": "Tetraselmis_chuii",
+            "indice_diversidad": 0.1,
+            "uniformidad": 1.0
+          },
+          "estadisticas_clases": {
+            "Tetraselmis_chuii": {
+              "conteo": 10,
+              "porcentaje": 100.0,
+              "confianza": {
+                "promedio": 0.9978160619735718,
+                "std": 0.0010704001456863252,
+                "min": 0.9954364895820618,
+                "max": 0.9988849759101868,
+                "mediana": 0.9983604550361633
+              },
+              "tamano": {
+                "area_promedio": 21429.697269836906,
+                "area_std": 919.6129644343264,
+                "area_min": 19420.23623239249,
+                "area_max": 22598.08585487306,
+                "diametro_promedio": 165.14344775119932,
+                "diametro_std": 3.5748651032454295
+              },
+              "densidad_relativa": 1.0
+            }
+          },
+          "resumen": "10 células detectadas, 13.62% de cobertura"
+        },
+        "parametros_deteccion": {
+          "conf_thres": 0.25,
+          "iou_thres": 0.45,
+          "imgsz": 640
+        },
+        "timestamp": "2026-01-11T19:23:50.631941",
+        "version_detector": "1.0"
+      }
+    }
+  ],
+  "errores": []
+}

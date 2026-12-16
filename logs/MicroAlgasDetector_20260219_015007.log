@@ -1,0 +1,9 @@
+2026-02-19 01:50:07 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260219_015007.log
+2026-02-19 01:50:07 - root - INFO - Nivel de log: INFO
+2026-02-19 01:50:08 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
+2026-02-19 01:50:08 - app.interfaz_grafica.ventana_principal - INFO - Señal lote_completado conectada a panel_estadisticas.actualizar_datos_lote
+2026-02-19 01:50:08 - __main__ - INFO - Aplicación iniciada correctamente
+2026-02-19 01:50:21 - app.logica.detector - INFO - Parche de torch.load aplicado (weights_only=False por defecto)
+2026-02-19 01:50:21 - app.logica.detector - INFO - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\yolo11m_microalgas\weights\best.pt
+2026-02-19 01:50:21 - app.logica.detector - ERROR - Error al cargar modelo: Can't get attribute 'C3k2' on <module 'ultralytics.nn.modules.block' from 'C:\\PythonProjects\\microalgas_detector\\.venv\\Lib\\site-packages\\ultralytics\\nn\\modules\\block.py'>
+2026-02-19 01:52:53 - __main__ - INFO - Aplicación finalizada con código: 0

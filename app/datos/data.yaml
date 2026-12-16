@@ -1,0 +1,7 @@
+# data.yaml
+path: C:/PythonProjects/microalgas_detector/datos
+train: imagenes/train
+val: imagenes/val
+
+nc: 3  # número de clases
+names: ['Chlorella', 'Spirulina', 'Dunaliella']

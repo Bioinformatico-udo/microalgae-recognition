@@ -1,0 +1,20 @@
+2026-02-20 03:08:43 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260220_030843.log
+2026-02-20 03:08:43 - root - INFO - Nivel de log: INFO
+2026-02-20 03:08:44 - app.interfaz_grafica.ventana_principal - INFO - Paneles creados exitosamente
+2026-02-20 03:08:44 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal datos_cargados conectada
+2026-02-20 03:08:44 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal deteccion_completada conectada
+2026-02-20 03:08:44 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal lote_completado conectada
+2026-02-20 03:08:44 - __main__ - INFO - Aplicación iniciada correctamente
+2026-02-20 03:09:02 - app.logica.detector - INFO - Parche de torch.load aplicado
+2026-02-20 03:09:02 - app.logica.detector - INFO - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\policlonal_20260219_055524\weights\best.pt
+2026-02-20 03:09:02 - app.logica.detector - INFO - Modelo cargado con 3 clases
+2026-02-20 03:09:02 - app.logica.detector - INFO - Clases: {0: 'Chlorella', 1: 'Spirulina', 2: 'Dunaliella'}
+2026-02-20 03:09:27 - app.interfaz_grafica.ventana_principal - INFO - 🔍 Detección completada recibida
+2026-02-20 03:09:27 - app.interfaz_grafica.ventana_principal - INFO - ✅ Detección completada: 10 detecciones
+2026-02-20 03:11:30 - app.interfaz_grafica.ventana_principal - INFO - 📦 Lote completado recibido
+2026-02-20 03:11:31 - app.interfaz_grafica.ventana_principal - INFO - ✅ Lote completado: 20 imágenes
+2026-02-20 03:12:27 - app.interfaz_grafica.ventana_principal - INFO - 📦 Lote completado recibido
+2026-02-20 03:12:27 - app.interfaz_grafica.ventana_principal - INFO - ✅ Lote completado: 20 imágenes
+2026-02-20 03:19:35 - app.interfaz_grafica.ventana_principal - INFO - 🔍 Detección completada recibida
+2026-02-20 03:19:35 - app.interfaz_grafica.ventana_principal - INFO - ✅ Detección completada: 5 detecciones
+2026-02-20 03:21:58 - __main__ - INFO - Aplicación finalizada con código: 0

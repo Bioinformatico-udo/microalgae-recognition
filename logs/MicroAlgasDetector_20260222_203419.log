@@ -1,0 +1,10 @@
+2026-02-22 20:34:19 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260222_203419.log
+2026-02-22 20:34:19 - root - INFO - Nivel de log: INFO
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - Paneles creados exitosamente
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal datos_cargados conectada
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal anotaciones_guardadas conectada
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal deteccion_completada conectada
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal lote_completado conectada
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal entrenamiento_completado conectada
+2026-02-22 20:34:20 - __main__ - INFO - Aplicación iniciada correctamente
+2026-02-22 20:34:20 - app.interfaz_grafica.ventana_principal - INFO - Ventana redimensionada a: 1920x1009

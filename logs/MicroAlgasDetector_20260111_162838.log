@@ -1,0 +1,15 @@
+2026-01-11 16:28:38 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260111_162838.log
+2026-01-11 16:28:38 - root - INFO - Nivel de log: INFO
+2026-01-11 16:28:39 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
+2026-01-11 16:28:40 - __main__ - INFO - Aplicación iniciada correctamente
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Analizando dataset en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Validando estructura en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Contenido del dataset: ['images', 'labels']
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Imágenes encontradas: 20
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Etiquetas encontradas: 20
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Clases detectadas: [0]
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Clases únicas detectadas: 1
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Coincidencias encontradas: 20 de 20 imágenes
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Clases detectadas: [0]
+2026-01-11 16:29:07 - app.logica.procesador_datos - INFO - Información del dataset: {'nombre_dataset': 'dataset_tch', 'ruta_dataset': 'C:\\PythonProjects\\microalgas_detector\\datos\\crudos\\dataset_tch', 'estructura_valida': True, 'num_imagenes': 20, 'num_etiquetas': 20, 'coincidencias': 20, 'clases_detectadas': [0], 'tamano_total_imagenes': 5893759}
+2026-01-11 16:31:00 - __main__ - INFO - Aplicación finalizada con código: 0

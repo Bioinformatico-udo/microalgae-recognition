@@ -1,0 +1,40 @@
+2026-02-23 23:56:28 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260223_235628.log
+2026-02-23 23:56:28 - root - INFO - Nivel de log: INFO
+2026-02-23 23:56:28 - __main__ - INFO - Iniciando aplicación MicroAlgas Detector
+2026-02-23 23:56:28 - __main__ - INFO - Tema 'moderno' aplicado correctamente
+2026-02-23 23:56:29 - app.logica.datos.gestor_anotaciones - INFO - Gestor de anotaciones inicializado
+2026-02-23 23:56:29 - app.logica.datos.cargador_dataset - INFO - Cargador de dataset inicializado
+2026-02-23 23:56:29 - app.interfaz_grafica.ventana_principal - ERROR - Error al crear paneles: 'QHBoxLayout' object has no attribute 'addSeparator'
+2026-02-23 23:56:29 - app.interfaz_grafica.ventana_principal - ERROR - Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 63, in inicializar_interfaz
+    self.panel_anotacion = PanelAnotacion(self.config)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 673, in __init__
+    self._inicializar_ui()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 691, in _inicializar_ui
+    panel_central = self._crear_panel_central()
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 824, in _crear_panel_central
+    toolbar.addSeparator()
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'QHBoxLayout' object has no attribute 'addSeparator'
+
+2026-02-23 23:56:36 - __main__ - ERROR - Error al iniciar la aplicación: 'QHBoxLayout' object has no attribute 'addSeparator'
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 140, in main
+    ventana = VentanaPrincipal(config)
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 35, in __init__
+    self.inicializar_interfaz()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 63, in inicializar_interfaz
+    self.panel_anotacion = PanelAnotacion(self.config)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 673, in __init__
+    self._inicializar_ui()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 691, in _inicializar_ui
+    panel_central = self._crear_panel_central()
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_anotacion.py", line 824, in _crear_panel_central
+    toolbar.addSeparator()
+    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'QHBoxLayout' object has no attribute 'addSeparator'

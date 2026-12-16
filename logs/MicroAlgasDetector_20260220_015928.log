@@ -1,0 +1,14 @@
+2026-02-20 01:59:28 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260220_015928.log
+2026-02-20 01:59:28 - root - INFO - Nivel de log: INFO
+2026-02-20 01:59:29 - app.interfaz_grafica.ventana_principal - INFO - Paneles creados exitosamente
+2026-02-20 01:59:29 - __main__ - ERROR - Error al iniciar la aplicación: name 'QLabel' is not defined
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 75, in main
+    ventana = VentanaPrincipal(config)
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 23, in __init__
+    self.inicializar_interfaz()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 60, in inicializar_interfaz
+    label_instrucciones = QLabel(
+                          ^^^^^^
+NameError: name 'QLabel' is not defined

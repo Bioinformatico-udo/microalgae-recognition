@@ -1,0 +1,72 @@
+2026-02-03 04:49:19 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260203_044919.log
+2026-02-03 04:49:19 - root - INFO - Nivel de log: INFO
+2026-02-03 04:49:21 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
+2026-02-03 04:49:21 - __main__ - INFO - Aplicación iniciada correctamente
+2026-02-03 04:50:04 - app.logica.procesador_datos - INFO - Analizando dataset en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch_real
+2026-02-03 04:50:04 - app.logica.procesador_datos - INFO - Validando estructura en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch_real
+2026-02-03 04:50:04 - app.logica.procesador_datos - INFO - Contenido del dataset: ['data.yaml', 'test', 'train', 'valid']
+2026-02-03 04:50:04 - app.logica.procesador_datos - INFO - Imágenes encontradas: 168
+2026-02-03 04:50:04 - app.logica.procesador_datos - INFO - Etiquetas encontradas: 168
+2026-02-03 04:50:06 - app.logica.procesador_datos - INFO - Clases detectadas: [0]
+2026-02-03 04:50:06 - app.logica.procesador_datos - INFO - Clases únicas detectadas: 1
+2026-02-03 04:50:06 - app.logica.procesador_datos - INFO - Coincidencias encontradas: 168 de 168 imágenes
+2026-02-03 04:50:06 - app.logica.procesador_datos - INFO - Clases detectadas: [0]
+2026-02-03 04:50:06 - app.logica.procesador_datos - INFO - Información del dataset: {'nombre_dataset': 'dataset_tch_real', 'ruta_dataset': 'C:\\PythonProjects\\microalgas_detector\\datos\\crudos\\dataset_tch_real', 'estructura_valida': True, 'num_imagenes': 168, 'num_etiquetas': 168, 'coincidencias': 168, 'clases_detectadas': [0], 'tamano_total_imagenes': 4727557}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Validando estructura en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch_real
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Contenido del dataset: ['data.yaml', 'test', 'train', 'valid']
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Imágenes encontradas: 168
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Etiquetas encontradas: 168
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Clases detectadas: [0]
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Clases únicas detectadas: 1
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Dividiendo dataset: train=0.7, val=0.15, test=0.15000000000000005
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Total imágenes: 168
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Train: 117 (69.6%)
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Val: 25 (14.9%)
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Test: 26 (15.5%)
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - train: 117 imágenes, 117 etiquetas
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - val: 25 imágenes, 25 etiquetas
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - test: 26 imágenes, 26 etiquetas
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Nombres generados para monoclonal: ['Chlorella_vulgaris']
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Archivo data.yaml generado: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch_real\data.yaml
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Configuración: {'path': '.', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Chlorella_vulgaris']}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Creando dataset procesado en: c:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Procesando conjunto train: 117 imágenes
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 10/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 20/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 30/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 40/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 50/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 60/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 70/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 80/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 90/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 100/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 110/117 archivos para train
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Procesando conjunto val: 25 imágenes
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 10/25 archivos para val
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 20/25 archivos para val
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Procesando conjunto test: 26 imágenes
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 10/26 archivos para test
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO -   Copiados 20/26 archivos para test
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Nombres generados para monoclonal: ['Chlorella_vulgaris']
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Archivo data.yaml generado: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_tch_real\data.yaml
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Configuración: {'path': '.', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Chlorella_vulgaris']}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - data.yaml actualizado con path: c:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Dataset procesado creado: 168 archivos copiados
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Distribución de clases: {0: 1482}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Estadísticas: {'train': 117, 'val': 25, 'test': 26, 'total': 168, 'num_clases': 1, 'clases_detectadas': [0], 'distribucion_clases': {0: 1482}}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Distribución de clases: {0: 1482}
+2026-02-03 04:51:17 - app.logica.procesador_datos - INFO - Estadísticas: {'train': 117, 'val': 25, 'test': 26, 'total': 168, 'num_clases': 1, 'clases_detectadas': [0], 'distribucion_clases': {0: 1482}}
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Preparando dataset en: C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Tipo de cultivo: monoclonal
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Contenido del directorio: ['data.yaml', 'images', 'labels']
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Contenido de data.yaml: {'path': 'c:\\PythonProjects\\microalgas_detector\\datos\\dataset_tch_real_procesado', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Chlorella_vulgaris']}
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - train: 117 archivos
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - val: 25 archivos
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - train: 117 archivos
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - val: 25 archivos
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Total imágenes encontradas: 168
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Total etiquetas encontradas: 168
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Dataset preparado exitosamente: C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Iniciando entrenamiento para modelo: yolo11m_microalgas
+2026-02-03 04:52:24 - app.logica.entrenador - INFO - Comando completo: yolo train model=yolo11m.pt data=C:\PythonProjects\microalgas_detector\datos\dataset_tch_real_procesado\data.yaml epochs=300 imgsz=640 batch=16 workers=4 lr0=0.01 optimizer=SGD weight_decay=0.0 hsv_h=0.015 hsv_s=0.7 hsv_v=0.4 fliplr=0.5 scale=0.5 save_period=10 save=true project=C:\PythonProjects\microalgas_detector\modelos\entrenados name=yolo11m_microalgas

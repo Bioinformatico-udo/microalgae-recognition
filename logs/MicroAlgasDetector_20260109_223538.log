@@ -1,0 +1,40 @@
+2026-01-09 22:35:38,857 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260109_223538.log
+2026-01-09 22:35:38,858 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
+2026-01-09 22:35:39,399 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
+2026-01-09 22:35:52,439 - app.logica.procesador_datos - INFO - procesador_datos.py:29 - Analizando dataset en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba
+2026-01-09 22:35:52,439 - app.logica.procesador_datos - INFO - procesador_datos.py:153 - Validando estructura en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba
+2026-01-09 22:35:52,440 - app.logica.procesador_datos - INFO - procesador_datos.py:167 - Contenido del dataset: ['data.yaml', 'images', 'labels']
+2026-01-09 22:35:52,445 - app.logica.procesador_datos - INFO - procesador_datos.py:178 - Imágenes encontradas: 20
+2026-01-09 22:35:52,445 - app.logica.procesador_datos - INFO - procesador_datos.py:179 - Etiquetas encontradas: 20
+2026-01-09 22:35:52,446 - app.logica.procesador_datos - INFO - procesador_datos.py:196 - ✓ Directorio 'images' encontrado
+2026-01-09 22:35:52,446 - app.logica.procesador_datos - INFO - procesador_datos.py:201 - ✓ Directorio 'labels' encontrado
+2026-01-09 22:35:52,455 - app.logica.procesador_datos - INFO - procesador_datos.py:117 - Coincidencias encontradas: 20 de 20 imágenes
+2026-01-09 22:35:52,459 - app.logica.procesador_datos - INFO - procesador_datos.py:143 - Clases detectadas: [0, 1, 2]
+2026-01-09 22:35:52,459 - app.logica.procesador_datos - INFO - procesador_datos.py:76 - Información del dataset: {'nombre_dataset': 'dataset_prueba', 'ruta_dataset': 'C:\\PythonProjects\\microalgas_detector\\datos\\crudos\\dataset_prueba', 'estructura_valida': True, 'num_imagenes': 20, 'num_etiquetas': 20, 'coincidencias': 20, 'clases_detectadas': [0, 1, 2], 'tamano_total_imagenes': 4530730}
+2026-01-09 22:36:53,928 - app.logica.procesador_datos - INFO - procesador_datos.py:153 - Validando estructura en: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba
+2026-01-09 22:36:53,937 - app.logica.procesador_datos - INFO - procesador_datos.py:167 - Contenido del dataset: ['data.yaml', 'images', 'labels']
+2026-01-09 22:36:53,943 - app.logica.procesador_datos - INFO - procesador_datos.py:178 - Imágenes encontradas: 20
+2026-01-09 22:36:53,943 - app.logica.procesador_datos - INFO - procesador_datos.py:179 - Etiquetas encontradas: 20
+2026-01-09 22:36:53,944 - app.logica.procesador_datos - INFO - procesador_datos.py:196 - ✓ Directorio 'images' encontrado
+2026-01-09 22:36:53,945 - app.logica.procesador_datos - INFO - procesador_datos.py:201 - ✓ Directorio 'labels' encontrado
+2026-01-09 22:36:53,945 - app.logica.procesador_datos - INFO - procesador_datos.py:215 - Dividiendo dataset: train=0.7, val=0.15, test=0.15000000000000005
+2026-01-09 22:36:53,949 - app.logica.procesador_datos - INFO - procesador_datos.py:247 - Total imágenes: 20
+2026-01-09 22:36:53,950 - app.logica.procesador_datos - INFO - procesador_datos.py:248 - Train: 14 (70.0%)
+2026-01-09 22:36:53,951 - app.logica.procesador_datos - INFO - procesador_datos.py:249 - Val: 3 (15.0%)
+2026-01-09 22:36:53,952 - app.logica.procesador_datos - INFO - procesador_datos.py:250 - Test: 3 (15.0%)
+2026-01-09 22:36:53,954 - app.logica.procesador_datos - INFO - procesador_datos.py:320 - train: 14 imágenes, 14 etiquetas
+2026-01-09 22:36:53,954 - app.logica.procesador_datos - INFO - procesador_datos.py:320 - val: 3 imágenes, 3 etiquetas
+2026-01-09 22:36:53,954 - app.logica.procesador_datos - INFO - procesador_datos.py:320 - test: 3 imágenes, 3 etiquetas
+2026-01-09 22:36:53,956 - app.logica.procesador_datos - INFO - procesador_datos.py:351 - Archivo data.yaml generado: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba\data.yaml
+2026-01-09 22:36:53,956 - app.logica.procesador_datos - INFO - procesador_datos.py:352 - Configuración: {'path': '.', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 3, 'names': ['Chlorella', 'Spirulina', 'Dunaliella']}
+2026-01-09 22:36:53,964 - app.logica.procesador_datos - INFO - procesador_datos.py:381 - Creando dataset procesado en: c:\PythonProjects\microalgas_detector\datos\dataset_prueba_procesado
+2026-01-09 22:36:53,964 - app.logica.procesador_datos - INFO - procesador_datos.py:390 - Procesando conjunto train: 14 imágenes
+2026-01-09 22:36:53,992 - app.logica.procesador_datos - INFO - procesador_datos.py:417 -   Copiados 10/14 archivos para train
+2026-01-09 22:36:54,002 - app.logica.procesador_datos - INFO - procesador_datos.py:390 - Procesando conjunto val: 3 imágenes
+2026-01-09 22:36:54,008 - app.logica.procesador_datos - INFO - procesador_datos.py:390 - Procesando conjunto test: 3 imágenes
+2026-01-09 22:36:54,018 - app.logica.procesador_datos - INFO - procesador_datos.py:351 - Archivo data.yaml generado: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba\data.yaml
+2026-01-09 22:36:54,018 - app.logica.procesador_datos - INFO - procesador_datos.py:352 - Configuración: {'path': '.', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Chlorella_vulgaris']}
+2026-01-09 22:36:54,031 - app.logica.procesador_datos - INFO - procesador_datos.py:449 - data.yaml actualizado con path: c:\PythonProjects\microalgas_detector\datos\dataset_prueba_procesado
+2026-01-09 22:36:54,031 - app.logica.procesador_datos - INFO - procesador_datos.py:453 - Dataset procesado creado: 20 archivos copiados
+2026-01-09 22:36:54,032 - app.logica.procesador_datos - INFO - procesador_datos.py:493 - Estadísticas: {'train': 14, 'val': 3, 'test': 3, 'total': 20, 'num_clases': 1}
+2026-01-09 22:36:54,032 - app.logica.procesador_datos - INFO - procesador_datos.py:493 - Estadísticas: {'train': 14, 'val': 3, 'test': 3, 'total': 20, 'num_clases': 1}

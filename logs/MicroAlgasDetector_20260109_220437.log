@@ -1,0 +1,5 @@
+2026-01-09 22:04:37,497 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260109_220437.log
+2026-01-09 22:04:37,498 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
+2026-01-09 22:04:38,191 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
+2026-01-09 22:05:09,504 - app.logica.entrenador - ERROR - entrenador.py:28 - Falta el directorio: images
+2026-01-09 22:07:46,648 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0

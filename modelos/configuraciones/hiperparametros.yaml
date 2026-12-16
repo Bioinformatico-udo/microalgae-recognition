@@ -1,0 +1,53 @@
+# Hiperparámetros para entrenamiento YOLO11
+
+# Configuración básica
+epochs: 100
+batch_size: 16
+imgsz: 640
+workers: 4
+device: 0  # 0 para GPU, cpu para CPU
+
+# Optimización
+lr0: 0.01          # Learning rate inicial
+lrf: 0.01          # Learning rate final
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+
+# Aumento de datos
+hsv_h: 0.015       # Hue
+hsv_s: 0.7         # Saturation
+hsv_v: 0.4         # Value
+degrees: 0.0       # Rotación
+translate: 0.1     # Traslación
+scale: 0.5         # Escalado
+shear: 0.0         # Shear
+perspective: 0.0   # Perspectiva
+flipud: 0.0        # Flip up-down
+fliplr: 0.5        # Flip left-right
+mosaic: 1.0        # Mosaic augmentation
+mixup: 0.0         # Mixup augmentation
+copy_paste: 0.0    # Copy-paste augmentation
+
+# Detección
+conf: 0.25         # Umbral de confianza
+iou: 0.45          # Umbral de NMS
+max_det: 300       # Máximo de detecciones por imagen
+
+# Guardado
+save_period: 10    # Guardar cada X épocas
+save_dir: modelos/entrenados
+name: yolo11_microalgas
+exist_ok: true     # Sobrescribir si existe
+
+# Validación
+val: true
+split: val
+save_json: false
+save_hybrid: false
+
+# Logging
+plots: true        # Generar gráficos
+verbose: true      # Mostrar progreso

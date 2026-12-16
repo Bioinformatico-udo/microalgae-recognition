@@ -1,0 +1,10 @@
+2026-01-09 22:09:52,776 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260109_220952.log
+2026-01-09 22:09:52,776 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
+2026-01-09 22:09:53,335 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
+2026-01-09 22:10:20,537 - app.logica.entrenador - INFO - entrenador.py:19 - Preparando dataset en: C:\PythonProjects\microalgas_detector\datos\procesados\dataset_prueba_procesado_2026-01-10T01-38-04
+2026-01-09 22:10:20,538 - app.logica.entrenador - INFO - entrenador.py:20 - Tipo de cultivo: monoclonal
+2026-01-09 22:10:20,540 - app.logica.entrenador - INFO - entrenador.py:38 - Contenido del directorio: ['entrenamiento', 'prueba', 'validacion']
+2026-01-09 22:10:20,541 - app.logica.entrenador - ERROR - entrenador.py:49 - Falta el directorio requerido: images
+2026-01-09 22:10:20,541 - app.logica.entrenador - INFO - entrenador.py:201 - Iniciando entrenamiento para modelo: yolo11m_microalgas
+2026-01-09 22:10:20,542 - app.logica.entrenador - ERROR - entrenador.py:207 - Dataset no preparado correctamente (dataset_path es None)
+2026-01-09 22:13:34,417 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0

@@ -1,0 +1,56 @@
+2026-01-10 02:50:32 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260110_025032.log
+2026-01-10 02:50:32 - root - INFO - Nivel de log: INFO
+2026-01-10 02:50:32 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260110_025032.log
+2026-01-10 02:50:32 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260110_025032.log
+2026-01-10 02:50:32 - root - INFO - Nivel de log: INFO
+2026-01-10 02:50:32 - root - INFO - Nivel de log: INFO
+2026-01-10 02:50:48 - __main__ - ERROR - Error al iniciar la aplicación: arguments did not match any overloaded call:
+  QSizePolicy(): too many arguments
+  QSizePolicy(horizontal: QSizePolicy.Policy, vertical: QSizePolicy.Policy, type: QSizePolicy.ControlType = QSizePolicy.DefaultType): argument 1 has unexpected type 'int'
+  QSizePolicy(variant: Any): too many arguments
+  QSizePolicy(a0: QSizePolicy): argument 1 has unexpected type 'int'
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 75, in main
+    ventana = VentanaPrincipal(config)
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 20, in __init__
+    self.inicializar_interfaz()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 34, in inicializar_interfaz
+    self.panel_deteccion = PanelDeteccion(self.config)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_deteccion.py", line 322, in __init__
+    self.inicializar_ui()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_deteccion.py", line 373, in inicializar_ui
+    toolbar.setIconSize(QSizePolicy(24, 24))
+                        ~~~~~~~~~~~^^^^^^^^
+TypeError: arguments did not match any overloaded call:
+  QSizePolicy(): too many arguments
+  QSizePolicy(horizontal: QSizePolicy.Policy, vertical: QSizePolicy.Policy, type: QSizePolicy.ControlType = QSizePolicy.DefaultType): argument 1 has unexpected type 'int'
+  QSizePolicy(variant: Any): too many arguments
+  QSizePolicy(a0: QSizePolicy): argument 1 has unexpected type 'int'
+2026-01-10 02:50:48 - __main__ - ERROR - Error al iniciar la aplicación: arguments did not match any overloaded call:
+  QSizePolicy(): too many arguments
+  QSizePolicy(horizontal: QSizePolicy.Policy, vertical: QSizePolicy.Policy, type: QSizePolicy.ControlType = QSizePolicy.DefaultType): argument 1 has unexpected type 'int'
+  QSizePolicy(variant: Any): too many arguments
+  QSizePolicy(a0: QSizePolicy): argument 1 has unexpected type 'int'
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 75, in main
+    ventana = VentanaPrincipal(config)
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 20, in __init__
+    self.inicializar_interfaz()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\ventana_principal.py", line 34, in inicializar_interfaz
+    self.panel_deteccion = PanelDeteccion(self.config)
+                           ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_deteccion.py", line 322, in __init__
+    self.inicializar_ui()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "c:\PythonProjects\microalgas_detector\app\interfaz_grafica\panel_deteccion.py", line 373, in inicializar_ui
+    toolbar.setIconSize(QSizePolicy(24, 24))
+                        ~~~~~~~~~~~^^^^^^^^
+TypeError: arguments did not match any overloaded call:
+  QSizePolicy(): too many arguments
+  QSizePolicy(horizontal: QSizePolicy.Policy, vertical: QSizePolicy.Policy, type: QSizePolicy.ControlType = QSizePolicy.DefaultType): argument 1 has unexpected type 'int'
+  QSizePolicy(variant: Any): too many arguments
+  QSizePolicy(a0: QSizePolicy): argument 1 has unexpected type 'int'

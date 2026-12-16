@@ -1,0 +1,21 @@
+2026-01-11 16:40:10 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260111_164010.log
+2026-01-11 16:40:10 - root - INFO - Nivel de log: INFO
+2026-01-11 16:40:12 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
+2026-01-11 16:40:12 - __main__ - INFO - Aplicación iniciada correctamente
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - Preparando dataset en: C:\PythonProjects\microalgas_detector\datos\dataset_tch_procesado
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - Tipo de cultivo: monoclonal
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - Contenido del directorio: ['data.yaml', 'images', 'labels']
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - Contenido de data.yaml: {'path': 'c:\\PythonProjects\\microalgas_detector\\datos\\dataset_tch_procesado', 'train': 'images/train', 'val': 'images/val', 'test': 'images/test', 'nc': 1, 'names': ['Chlorella_vulgaris']}
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - train: 15 archivos
+2026-01-11 16:41:06 - app.logica.entrenador - INFO - val: 5 archivos
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - train: 15 archivos
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - val: 5 archivos
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - Total imágenes encontradas: 20
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - Total etiquetas encontradas: 20
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - Dataset preparado exitosamente: C:\PythonProjects\microalgas_detector\datos\dataset_tch_procesado
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - Iniciando entrenamiento para modelo: yolo11m_microalgas
+2026-01-11 16:41:07 - app.logica.entrenador - INFO - Comando completo: yolo train model=yolo11m.pt data=C:\PythonProjects\microalgas_detector\datos\dataset_tch_procesado\data.yaml epochs=20 imgsz=640 batch=16 workers=4 lr0=0.01 optimizer=SGD weight_decay=0.0 hsv_h=0.015 hsv_s=0.7 hsv_v=0.4 fliplr=0.5 scale=0.5 save_period=10 save=true project=C:\PythonProjects\microalgas_detector\modelos\entrenados name=yolo11m_microalgas
+2026-01-11 17:13:43 - app.logica.entrenador - INFO - Entrenamiento completado exitosamente
+2026-01-11 17:26:20 - app.logica.detector - INFO - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\yolo11m_microalgas4\weights\best.pt
+2026-01-11 17:26:21 - app.logica.detector - INFO - Modelo cargado exitosamente
+2026-01-11 17:29:16 - __main__ - INFO - Aplicación finalizada con código: 0

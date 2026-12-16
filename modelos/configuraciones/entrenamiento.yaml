@@ -1,0 +1,18 @@
+hiperparametros:
+  batch: 16
+  epochs: 30
+  fliplr: 0.5
+  flipud: 0.0
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  imgsz: 640
+  lr0: 0.01
+  optimizer: SGD
+  save_period: 10
+  scale: 0.5
+  weight_decay: 0.0
+  workers: 4
+nombre_modelo: yolo11m_microalgas
+ruta_dataset: C:/PythonProjects/microalgas_detector/datos/dataset_tch_real_procesado
+tipo_cultivo: monoclonal

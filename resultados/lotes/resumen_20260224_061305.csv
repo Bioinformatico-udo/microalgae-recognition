@@ -1,0 +1,21 @@
+Imagen,Detecciones,Clases,Confianza Promedio,Área Promedio,Cobertura,Densidad
+microalga_000.jpg,5,"Chlorella,Dunaliella,Spirulina",0.900,1014.9,0.0,0.0
+microalga_001.jpg,10,"Chlorella,Dunaliella",0.791,1312.2,0.0,0.0
+microalga_002.jpg,7,"Chlorella,Dunaliella,Spirulina",0.792,784.8,0.0,0.0
+microalga_003.jpg,10,"Chlorella,Dunaliella,Spirulina",0.775,1300.0,0.0,0.0
+microalga_004.jpg,9,"Chlorella,Dunaliella,Spirulina",0.840,1317.3,0.0,0.0
+microalga_005.jpg,13,"Chlorella,Dunaliella,Spirulina",0.797,1507.5,0.0,0.0
+microalga_006.jpg,5,"Chlorella,Dunaliella,Spirulina",0.826,1172.1,0.0,0.0
+microalga_007.jpg,14,"Chlorella,Dunaliella,Spirulina",0.769,1379.6,0.0,0.0
+microalga_008.jpg,15,"Chlorella,Dunaliella,Spirulina",0.796,1128.8,0.0,0.0
+microalga_009.jpg,5,"Dunaliella,Spirulina",0.690,755.4,0.0,0.0
+microalga_010.jpg,8,"Chlorella,Dunaliella,Spirulina",0.787,870.0,0.0,0.0
+microalga_011.jpg,14,"Chlorella,Dunaliella,Spirulina",0.812,1219.7,0.0,0.0
+microalga_012.jpg,11,"Chlorella,Dunaliella,Spirulina",0.840,1320.0,0.0,0.0
+microalga_013.jpg,7,"Chlorella,Dunaliella,Spirulina",0.820,1012.8,0.0,0.0
+microalga_014.jpg,8,"Chlorella,Dunaliella,Spirulina",0.796,1318.9,0.0,0.0
+microalga_015.jpg,11,"Chlorella,Dunaliella,Spirulina",0.773,1269.5,0.0,0.0
+microalga_016.jpg,8,"Chlorella,Dunaliella,Spirulina",0.834,1337.1,0.0,0.0
+microalga_017.jpg,6,"Chlorella,Dunaliella,Spirulina",0.828,1384.8,0.0,0.0
+microalga_018.jpg,12,"Chlorella,Dunaliella,Spirulina",0.771,1264.7,0.0,0.0
+microalga_019.jpg,6,"Chlorella,Dunaliella,Spirulina",0.736,1275.1,0.0,0.0

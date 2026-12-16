@@ -1,0 +1,28 @@
+2026-08-04 11:55:12 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260804_115512.log
+2026-08-04 11:55:12 - root - INFO - Nivel de log: INFO
+2026-08-04 11:55:12 - __main__ - INFO - Iniciando aplicación MicroAlgas Detector con S.A.R.C.M.
+2026-08-04 11:55:12 - app.interfaz_grafica.splash_screen_epico - INFO - ✨ Pantalla de inicio con imagen COMPLETA creada (900x600)
+2026-08-04 11:55:20 - __main__ - INFO - Tema 'moderno' aplicado correctamente
+2026-08-04 11:55:21 - app.logica.datos.gestor_anotaciones - INFO - Gestor de anotaciones inicializado
+2026-08-04 11:55:21 - app.logica.datos.cargador_dataset - INFO - Cargador de dataset inicializado
+2026-08-04 11:55:21 - app.interfaz_grafica.panel_anotacion - INFO - Panel de anotación inicializado
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - Paneles creados exitosamente
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal datos_cargados conectada
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal anotaciones_guardadas conectada
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal deteccion_completada conectada
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal lote_completado conectada
+2026-08-04 11:55:21 - app.interfaz_grafica.ventana_principal - INFO - ✅ Señal entrenamiento_completado conectada
+2026-08-04 11:55:22 - __main__ - INFO - Aplicación iniciada correctamente
+2026-08-04 11:55:22 - app.interfaz_grafica.ventana_principal - INFO - Ventana redimensionada a: 1920x1009
+2026-08-04 11:56:32 - app.interfaz_grafica.panel_anotacion - INFO - Clases cargadas: ['Chlorella', 'Spirulina', 'Dunaliella']
+2026-08-04 11:57:25 - app.interfaz_grafica.panel_anotacion - INFO - Clases cargadas: ['Tetraselmis_chuii']
+2026-08-04 11:58:26 - app.interfaz_grafica.panel_anotacion - INFO - Clases cargadas: ['Tetraselmis_chuii']
+2026-08-04 12:00:18 - app.logica.entrenador - INFO - Preparando dataset en: C:\PythonProjects\microalgas_detector\datos\procesados
+2026-08-04 12:00:18 - app.logica.entrenador - INFO - Tipo de cultivo: monoclonal
+2026-08-04 12:00:18 - app.logica.entrenador - ERROR - No se encontró data.yaml
+2026-08-04 12:01:27 - app.logica.detector - INFO - Parche de torch.load aplicado
+2026-08-04 12:01:27 - app.logica.detector - INFO - Cargando modelo desde: c:\PythonProjects\microalgas_detector\modelos\preentrenados\yolo11m.pt
+2026-08-04 12:01:27 - app.logica.detector - INFO - Modelo cargado con 80 clases
+2026-08-04 12:01:27 - app.logica.detector - INFO - Clases: {0: 'person', 1: 'bicycle', 2: 'car', 3: 'motorcycle', 4: 'airplane', 5: 'bus', 6: 'train', 7: 'truck', 8: 'boat', 9: 'traffic light', 10: 'fire hydrant', 11: 'stop sign', 12: 'parking meter', 13: 'bench', 14: 'bird', 15: 'cat', 16: 'dog', 17: 'horse', 18: 'sheep', 19: 'cow', 20: 'elephant', 21: 'bear', 22: 'zebra', 23: 'giraffe', 24: 'backpack', 25: 'umbrella', 26: 'handbag', 27: 'tie', 28: 'suitcase', 29: 'frisbee', 30: 'skis', 31: 'snowboard', 32: 'sports ball', 33: 'kite', 34: 'baseball bat', 35: 'baseball glove', 36: 'skateboard', 37: 'surfboard', 38: 'tennis racket', 39: 'bottle', 40: 'wine glass', 41: 'cup', 42: 'fork', 43: 'knife', 44: 'spoon', 45: 'bowl', 46: 'banana', 47: 'apple', 48: 'sandwich', 49: 'orange', 50: 'broccoli', 51: 'carrot', 52: 'hot dog', 53: 'pizza', 54: 'donut', 55: 'cake', 56: 'chair', 57: 'couch', 58: 'potted plant', 59: 'bed', 60: 'dining table', 61: 'toilet', 62: 'tv', 63: 'laptop', 64: 'mouse', 65: 'remote', 66: 'keyboard', 67: 'cell phone', 68: 'microwave', 69: 'oven', 70: 'toaster', 71: 'sink', 72: 'refrigerator', 73: 'book', 74: 'clock', 75: 'vase', 76: 'scissors', 77: 'teddy bear', 78: 'hair drier', 79: 'toothbrush'}
+2026-08-04 12:02:37 - app.interfaz_grafica.ventana_principal - INFO - 🔍 Detección completada recibida
+2026-08-04 12:03:04 - __main__ - INFO - Aplicación finalizada con código: 0

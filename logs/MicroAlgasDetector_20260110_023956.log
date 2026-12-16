@@ -1,0 +1,8 @@
+2026-01-10 02:39:56,545 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260110_023956.log
+2026-01-10 02:39:56,545 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
+2026-01-10 02:39:56,620 - __main__ - ERROR - main.py:81 - Error al iniciar la aplicación: type object 'ApplicationAttribute' has no attribute 'AA_UseHighDpiPixmaps'
+Traceback (most recent call last):
+  File "c:\PythonProjects\microalgas_detector\app\main.py", line 60, in main
+    app.setAttribute(Qt.ApplicationAttribute.AA_UseHighDpiPixmaps, True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'ApplicationAttribute' has no attribute 'AA_UseHighDpiPixmaps'

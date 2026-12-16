@@ -1,0 +1,5 @@
+2026-01-09 21:57:06,949 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260109_215706.log
+2026-01-09 21:57:06,949 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
+2026-01-09 21:57:07,765 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
+2026-01-09 21:57:56,932 - app.logica.entrenador - ERROR - entrenador.py:47 - Error en entrenamiento: unsupported operand type(s) for /: 'NoneType' and 'str'
+2026-01-09 22:04:10,368 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0
