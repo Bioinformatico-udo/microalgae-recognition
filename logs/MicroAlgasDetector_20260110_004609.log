@@ -1,4 +1,0 @@
-2026-01-10 00:46:09,681 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260110_004609.log
-2026-01-10 00:46:09,681 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
-2026-01-10 00:46:13,982 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
-2026-01-10 00:58:30,236 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0

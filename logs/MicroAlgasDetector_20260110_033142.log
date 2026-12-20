@@ -1,7 +1,0 @@
-2026-01-10 03:31:42 - root - INFO - Logging configurado. Archivo: c:\PythonProjects\microalgas_detector\logs\MicroAlgasDetector_20260110_033142.log
-2026-01-10 03:31:42 - root - INFO - Nivel de log: INFO
-2026-01-10 03:31:43 - app.interfaz_grafica.ventana_principal - INFO - Señal deteccion_completada conectada
-2026-01-10 03:31:43 - __main__ - INFO - Aplicación iniciada correctamente
-2026-01-10 03:32:48 - app.logica.detector - INFO - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\yolo11m_microalgas2\weights\best.pt
-2026-01-10 03:32:48 - app.logica.detector - INFO - Modelo cargado exitosamente
-2026-01-10 03:37:29 - __main__ - INFO - Aplicación finalizada con código: 0

@@ -1,8 +1,0 @@
-2026-01-09 21:15:42,945 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260109_211542.log
-2026-01-09 21:15:42,946 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
-2026-01-09 21:15:43,815 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
-2026-01-09 21:16:20,072 - app.logica.procesador_datos - INFO - procesador_datos.py:297 - Dataset dividido: Train=14, Val=2, Test=4
-2026-01-09 21:16:20,077 - app.logica.procesador_datos - INFO - procesador_datos.py:333 - Archivo data.yaml generado: C:\PythonProjects\microalgas_detector\datos\crudos\dataset_prueba\data.yaml
-2026-01-09 21:16:20,149 - app.logica.procesador_datos - INFO - procesador_datos.py:401 - Dataset procesado creado en: c:\PythonProjects\microalgas_detector\datos\procesados\dataset_prueba_procesado_2026-01-10T01-16-20
-2026-01-09 21:16:20,149 - app.logica.procesador_datos - INFO - procesador_datos.py:402 - Estadísticas de copia: {'train': 14, 'val': 2, 'test': 4}
-2026-01-09 21:35:30,082 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0

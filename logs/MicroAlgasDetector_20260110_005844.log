@@ -1,8 +1,0 @@
-2026-01-10 00:58:44,473 - app.utilidades.logger - INFO - logger.py:72 - Logging configurado. Archivo: logs\MicroAlgasDetector_20260110_005844.log
-2026-01-10 00:58:44,473 - app.utilidades.logger - INFO - logger.py:73 - Nivel de log: INFO
-2026-01-10 00:58:45,026 - __main__ - INFO - main.py:88 - Aplicación iniciada correctamente
-2026-01-10 01:00:22,491 - app.logica.detector - INFO - detector.py:40 - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\yolo11m_microalgas2\weights\best.pt
-2026-01-10 01:00:22,588 - app.logica.detector - INFO - detector.py:47 - Modelo cargado exitosamente
-2026-01-10 01:02:16,425 - app.logica.detector - INFO - detector.py:40 - Cargando modelo desde: C:\PythonProjects\microalgas_detector\modelos\entrenados\yolo11m_microalgas2\weights\best.pt
-2026-01-10 01:02:16,519 - app.logica.detector - INFO - detector.py:47 - Modelo cargado exitosamente
-2026-01-10 01:05:15,053 - __main__ - INFO - main.py:93 - Aplicación finalizada con código: 0
